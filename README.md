@@ -1,31 +1,34 @@
-# 나루토 질풍전: 얼티밋 닌자 스톰 3 풀 버스트 HD 한국어 패치
+# 나루토 질풍전: 얼티밋 닌자 스톰 3 풀 버스트 HD 비공식 한글패치
 
-**NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD** (`dlc\NSUNS3.exe`, 64비트 HD 버전)용 비공식 한국어 패치 및 오픈소스 빌드 도구입니다.
+Steam판 **NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD**용 비공식 한글패치입니다.
+스토리 대사, 메뉴, 튜토리얼, 술법·캐릭터·닌자 정보 카드, 미션·배틀 조건 등 게임 내 텍스트 약 2만 5천 문장을 한국어로 옮겼습니다.
 
-기존 2013년판(32비트 `NS3FB.exe`)용 한글 패치와 달리, 본 패치는 **Steam HD 버전(`dlc\NSUNS3.exe`)**의 64비트 `messageInfo.bin.xfbin` 및 UTF-16 `xfgame_cmn.fnt.xfbin` 포맷에 맞춰 제작되었습니다.
+- 대상: 64비트 HD 버전 `dlc\NSUNS3.exe` (2013년판 32비트 `NS3FB.exe`용이 아님)
+- 고유 문자열 25,065개 번역 (Claude, Gemini 기계 번역 바탕) · 게임 태그(`color`, `icon`, `string` 등) 100% 보존
+- 폰트: 네이버 **나눔고딕 Bold** (SIL OFL 1.1) 기반 2048×2048 아틀라스, 완성형 2,350자 + 기호·영문 포함 2,575글리프
+- `.exe`와 `.cpk`는 수정하지 않음 → `dlc\data_win32\`에 파일 2개만 넣는 루즈 파일 방식, 지우면 바로 원상 복구
 
----
+> 번역은 기계 번역(Claude, Gemini)을 바탕으로 했습니다. 어색한 문장이나 오역을 발견하면 [이슈](../../issues)로 알려 주세요.
 
-## 주요 특징
+## 스크린샷
 
-- **전체 게임 텍스트 한국어화**: `data/message/WIN64/eng/messageInfo.bin.xfbin` 내 총 28,109개 항목(고유 번역 대상 25,065개 문자열 — 스토리 대사, 메뉴, 튜토리얼, 술법/캐릭터/닌자 정보 카드, 미션/배틀 조건 등) 번역 및 모든 XML/아이콘 태그(`color`, `icon`, `string` 등) 100% 보존
-- **전용 고해상도 한글 폰트**: `xfgame_cmn.fnt.xfbin` (NFH UTF-16 + NTP3 DXT5 2048×2048 아틀라스, **나눔고딕 Bold (SIL OFL 1.1)** 기반, KS X 1001 완성형 2,350자 + 기호/영문/번역 사용 문자 100% 포함 총 2,575글리프)
-- **원본 파일 무손상 (`data_win32` 루즈 파일 방식)**: 대용량 `.cpk` 아카이브를 변조하거나 실행 파일(`.exe`)을 패치하지 않고, 게임 엔진의 `dlc\data_win32\` 오버라이드 경로에 2개 파일만 배치합니다.
+| 타이틀 화면 | 게임 모드 선택 |
+|---|---|
+| ![타이틀 화면](images/title.jpg) | ![게임 모드 선택](images/mode_select.jpg) |
+| **캐릭터 선택 (술법 이름)** | **온라인 배틀 · 닌자 정보 카드** |
+| ![캐릭터 선택](images/character_select.jpg) | ![온라인 배틀](images/online_battle.jpg) |
 
----
+## 설치
 
-## 설치 방법
+1. [Releases](../../releases)에서 `NSUNS3-HD-Korean-Patch-vX.X.X.zip`을 받아 압축을 풉니다.
+2. 게임이 꺼진 상태에서 **`install.bat`** 을 더블클릭합니다.
+   - 게임 폴더는 기본 Steam 경로(`C:\Program Files (x86)\Steam`, `D:`~`F:\SteamLibrary`)에서 자동으로 찾습니다. 못 찾으면 경로를 입력하라고 나옵니다.
+   - 게임이 `Program Files` 아래에 있어 복사에 실패하면 관리자 권한으로 다시 실행하세요.
+3. Steam에서 게임을 실행할 때 **HD 버전**을 선택합니다.
 
-### 방법 1: 자동 설치 (`install.bat`)
-1. [Releases](../../releases)에서 최신 릴리즈 ZIP (`NSUNS3-HD-Korean-Patch-v1.0.2.zip`)을 다운로드하고 압축을 풉니다.
-2. **`install.bat`**을 실행합니다. (기본 Steam 설치 경로를 자동 탐색하며, 다른 드라이브에 설치된 경우 게임 폴더 경로를 입력할 수 있습니다.)
-3. Steam 라이브러리에서 게임을 실행할 때 **HD 버전 (`NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD`)**을 선택해 실행합니다.
-   - Steam 게임 속성의 언어 설정은 **영어(English)**로 유지하세요.
+### 수동 설치
+저장소의 `patch\dlc\` 폴더를 게임 폴더에 그대로 복사해 덮어씁니다. 최종 배치는 아래와 같습니다.
 
-### 방법 2: 수동 설치
-저장소의 `patch\dlc\` 폴더를 게임 설치 경로(예: `...\steamapps\common\NARUTO SHIPPUDEN Ultimate Ninja STORM 3 Full Burst\`)에 복사하여 덮어씌웁니다.
-
-최종 배치 경로:
 ```text
 NARUTO SHIPPUDEN Ultimate Ninja STORM 3 Full Burst\
 └── dlc\
@@ -35,44 +38,68 @@ NARUTO SHIPPUDEN Ultimate Ninja STORM 3 Full Burst\
         └── ui\font\xfgame_cmn.fnt.xfbin
 ```
 
-### 제거 방법
-`uninstall.bat`을 실행하거나 `dlc\data_win32\message\WIN64\eng\messageInfo.bin.xfbin` 및 `dlc\data_win32\ui\font\xfgame_cmn.fnt.xfbin` 파일을 삭제하면 즉시 원본으로 복구됩니다.
+## 제거
 
----
+**`uninstall.bat`** 을 실행하면 원래 영어 상태로 돌아갑니다.
+직접 지우려면 `dlc\data_win32\message\WIN64\eng\messageInfo.bin.xfbin`과 `dlc\data_win32\ui\font\xfgame_cmn.fnt.xfbin` 두 파일만 삭제하면 됩니다. 원본 `.cpk`는 건드리지 않으므로 따로 백업할 필요가 없습니다.
+
+## 주의사항
+
+- **비공식 팬 패치입니다.** 사용에 따른 책임은 사용자에게 있습니다. 문제가 생기면 `uninstall.bat`으로 되돌릴 수 있습니다.
+- **HD 버전 전용입니다.** Steam 실행 시 2013년판(`NS3FB.exe`)을 고르면 한글이 나오지 않습니다.
+- **Steam 게임 언어는 영어(English)로 두세요.** 영어 텍스트 슬롯을 한국어로 바꾸는 방식이라 다른 언어에서는 적용되지 않습니다.
+- **세이브 파일은 수정하지 않습니다.** 패치 전후 세이브를 그대로 이어서 쓸 수 있습니다.
+- **게임 업데이트 후 한글이 사라지거나 게임이 실행되지 않으면** `uninstall.bat`으로 제거한 뒤 새 버전 패치를 기다리거나 [이슈](../../issues)로 알려 주세요.
+- **다른 모드와 함께 쓰는 경우** `messageInfo.bin.xfbin`이나 `xfgame_cmn.fnt.xfbin`을 바꾸는 모드와는 충돌합니다.
+- EULA 본문, 상표·제품명, 게임 내 `**No Translation (...)**` 더미 문자열은 원문을 유지했습니다.
+- **번역 품질**: 기계 번역 기반이라 말투가 장면마다 조금 다르거나 어색한 문장이 있을 수 있습니다.
+- **bat 실행 시 Windows SmartScreen 경고**가 뜰 수 있습니다. `추가 정보 → 실행`을 누르면 됩니다.
+- 패치 파일을 유료로 판매하거나 유료 배포물에 포함하지 마세요(나눔글꼴 라이선스 조건 포함).
+
+## 동작 방식
+
+| 대상 | 내용 |
+|---|---|
+| `dlc\data_win32\message\WIN64\eng\messageInfo.bin.xfbin` | 영어 메시지 테이블(엔트리 28,109개, 40바이트 구조)의 문자열을 한국어로 교체한 파일. 게임 태그와 줄바꿈 수는 원문 그대로 유지 |
+| `dlc\data_win32\ui\font\xfgame_cmn.fnt.xfbin` | 공용 UI 폰트를 NFH(UTF-16 글리프 표) + NTP3(DXT5 2048×2048 텍스처) 한글 아틀라스로 새로 만든 파일 |
+
+게임 엔진은 `dlc\data_win32\` 아래에 같은 경로의 파일이 있으면 `.cpk` 안의 원본 대신 그 파일을 읽습니다. 그래서 실행 파일이나 아카이브를 고치지 않고도 한글이 적용됩니다.
 
 ## 소스에서 직접 빌드하기
 
-Python 3.10+ (`pillow`, `numpy`) 환경에서 본인의 정품 게임 파일(`dlc\data\disc\dataRegion.cpk`)로부터 패치를 직접 재빌드할 수 있습니다.
+게임 원본 텍스트는 저작물이라 저장소에 넣지 않았습니다. 본인의 정품 게임 파일(`dlc\data\disc\dataRegion.cpk`)에서 패치를 직접 다시 만들 수 있습니다(Python 3.10+, `pillow`, `numpy` 필요).
 
 ```bash
 pip install pillow numpy
 
 # 1. 원본 CPK에서 영어 messageInfo 추출 (xorshift128 복호화 + CRILAYLA 압축 해제)
-python tools/cpk_extract.py "D:\SteamLibrary\steamapps\common\NARUTO SHIPPUDEN Ultimate Ninja STORM 3 Full Burst\dlc\data\disc\dataRegion.cpk" --out extracted
+python tools/cpk_extract.py "<게임 폴더>\dlc\data\disc\dataRegion.cpk" --out extracted
 
-# 2. 번역 사전(translations/ko_kr.json)과 OFL 한글 폰트(예: NanumGothic-Bold.ttf)로 패치 빌드
+# 2. 번역 사전(translations/ko_kr.json)과 OFL 한글 폰트로 패치 빌드 → patch/
 python tools/build_patch.py --orig-msg extracted/data/message/WIN64/eng/messageInfo.bin.xfbin --ttf NanumGothic-Bold.ttf
 ```
 
----
+## 저장소 구성
 
-## 저장소 구조
+```
+patch/dlc/data_win32/   바로 적용 가능한 패치 파일 2개 (messageInfo.bin.xfbin, xfgame_cmn.fnt.xfbin)
+translations/
+  ko_kr.json            고유 문자열 25,065개 영→한 번역 사전
+tools/
+  cpk_extract.py        Storm 3 HD CPK 언패커 (CRI @UTF + xorshift128 + CRILAYLA)
+  message_tool.py       messageInfo.bin.xfbin 추출·재빌드
+  font_builder.py       xfgame_cmn.fnt.xfbin (NFH UTF-16 + NTP3 DXT5) 한글 폰트 생성
+  build_patch.py        번역 사전 기반 통합 빌드 + 무결성 검증
+docs/glossary.md        번역 규칙·용어집
+images/                 README 스크린샷
+install.bat / uninstall.bat  Windows 원클릭 설치·제거
+```
 
-| 경로 | 설명 |
-| --- | --- |
-| `patch/dlc/data_win32/` | 바로 적용 가능한 한국어 패치 바이너리 (`messageInfo.bin.xfbin`, `xfgame_cmn.fnt.xfbin`) |
-| `translations/ko_kr.json` | 전체 25,065개 고유 문자열 영→한 번역 사전 |
-| `tools/cpk_extract.py` | Storm 3 HD CPK 언패커 (CRI `@UTF` + CC2 `xorshift128` + `CRILAYLA`) |
-| `tools/message_tool.py` | `messageInfo.bin.xfbin` (40바이트 엔트리) 추출기 및 재빌더 |
-| `tools/font_builder.py` | `xfgame_cmn.fnt.xfbin` (NFH UTF-16 + NTP3 DXT5) 한글 폰트 생성기 |
-| `tools/build_patch.py` | 번역 사전 기반 통합 빌드 및 무결성 검증 스크립트 |
-| `install.bat` / `uninstall.bat` | Windows 원클릭 설치/제거 스크립트 |
+## 크레딧 · 라이선스
 
----
+- 도구 스크립트와 한국어 번역 데이터: MIT 라이선스 ([LICENSE](LICENSE))
+- 폰트: 네이버 나눔고딕 Bold — SIL Open Font License 1.1 ([LICENSE-FONT-OFL.txt](LICENSE-FONT-OFL.txt)). 이 패치에는 네이버에서 제공한 나눔글꼴이 적용되어 있습니다. 폰트 아틀라스는 단독으로 판매할 수 없으며, 수정본도 같은 OFL 1.1로만 배포할 수 있습니다.
+- 번역: Claude, Gemini 기계 번역 + 용어집 기반 검수
 
-## 라이선스 및 안내
-
-- 본 프로젝트의 도구 스크립트 및 한국어 번역 데이터는 MIT 라이선스([LICENSE](LICENSE))로 공개됩니다.
-- 패치에 포함된 한글 폰트 아틀라스(`xfgame_cmn.fnt.xfbin`)는 네이버 **나눔고딕(NanumGothic Bold)**을 기반으로 제작되었으며 **SIL Open Font License 1.1**([LICENSE-FONT-OFL.txt](LICENSE-FONT-OFL.txt))을 따릅니다.
-- 게임 원본 리소스 및 저작권은 BANDAI NAMCO Entertainment 및 CyberConnect2에 있으며, 본 저장소는 비영리 유저 한국어화 목적으로 제작되었습니다.
-- EULA(최종 사용자 라이선스 계약) 본문 및 상표/제품명, 게임 내 `**No Translation (...)**` 더미 문자열은 원문을 유지했습니다.
+NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst는 BANDAI NAMCO Entertainment / CyberConnect2의 저작물이며, 원작 ©岸本斉史 スコット/集英社・テレビ東京・ぴえろ 입니다. 이 패치는 비공식 비영리 팬 패치이며 BANDAI NAMCO Entertainment와 관련이 없습니다.
+게임 아카이브 파일은 배포하지 않습니다.
