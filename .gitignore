@@ -1,0 +1,5 @@
+work/
+extracted/
+__pycache__/
+*.pyc
+*.zip
