@@ -8,12 +8,12 @@ import struct
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
-# Standard XFBIN header + chunk table from Storm 3 HD xfgame_cmn.fnt.xfbin (ver 0x68)
+# Exact XFBIN header + chunk table from Storm 3 HD chi/xfgame_cmn.fnt.xfbin (ver 0x68, 0xCC bytes)
 XFBIN_PREFIX = bytes.fromhex(
     "4e554343000000680000000000000000"
-    "0000007c000000030068000000000003"
-    "0000002c000000020000001600000003"
-    "00000018000000030000002400000003"
+    "000000b0000000020068820000000003"
+    "0000002b000000020000001600000003"
+    "00000017000000030000002400000003"
     "000000006e7563634368756e6b466f6e"
     "74006e7563634368756e6b5061676500"
     "6e7563634368756e6b496e6465780078"
