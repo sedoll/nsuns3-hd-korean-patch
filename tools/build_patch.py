@@ -20,7 +20,7 @@ def main():
     ap = argparse.ArgumentParser(description="Build Storm 3 HD Korean patch files.")
     ap.add_argument("--orig-msg", required=True, help="Path to original WIN64/eng/messageInfo.bin.xfbin")
     ap.add_argument("--trans", default=os.path.join(REPO, "translations", "ko_kr.json"), help="Path to ko_kr.json")
-    ap.add_argument("--ttf", default=r"C:\Windows\Fonts\malgunbd.ttf", help="Path to Korean TrueType font")
+    ap.add_argument("--ttf", required=True, help="Path to OFL Korean TrueType font (e.g., NanumGothic-Bold.ttf)")
     ap.add_argument("--out-dir", default=os.path.join(REPO, "patch"), help="Output patch root directory")
     ap.add_argument("--font-size", type=int, default=23)
     args = ap.parse_args()

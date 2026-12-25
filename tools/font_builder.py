@@ -155,7 +155,7 @@ def build_korean_font_xfbin(
     line_height: int = 28,
     atlas_w: int = 2048,
     atlas_h: int = 2048,
-    font_name: str = "MalgunGothicKR",
+    font_name: str = "NanumGothic",
     style_name: str = "Bold",
 ):
     if codepoints is None:
@@ -302,7 +302,7 @@ def build_korean_font_xfbin(
 if __name__ == "__main__":
     import argparse
     ap = argparse.ArgumentParser()
-    ap.add_argument("--ttf", default=r"C:\Windows\Fonts\malgunbd.ttf")
+    ap.add_argument("--ttf", required=True, help="Path to Korean TrueType font (e.g., NanumGothic-Bold.ttf)")
     ap.add_argument("--out", required=True)
     ap.add_argument("--size", type=int, default=23)
     ap.add_argument("--preview", default=None)

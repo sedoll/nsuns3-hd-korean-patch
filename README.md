@@ -9,7 +9,7 @@
 ## 주요 특징
 
 - **전체 게임 텍스트 한국어화**: `data/message/WIN64/eng/messageInfo.bin.xfbin` 내 총 28,109개 항목(고유 번역 대상 25,065개 문자열 — 스토리 대사, 메뉴, 튜토리얼, 술법/캐릭터/닌자 정보 카드, 미션/배틀 조건 등) 번역 및 모든 XML/아이콘 태그(`color`, `icon`, `string` 등) 100% 보존
-- **전용 고해상도 한글 폰트**: `xfgame_cmn.fnt.xfbin` (NFH UTF-16 + NTP3 DXT5 2048×2048 아틀라스, 맑은 고딕 Bold 기반, KS X 1001 완성형 2,350자 + 기호/영문/번역 사용 문자 100% 포함 총 2,575글리프)
+- **전용 고해상도 한글 폰트**: `xfgame_cmn.fnt.xfbin` (NFH UTF-16 + NTP3 DXT5 2048×2048 아틀라스, **나눔고딕 Bold (SIL OFL 1.1)** 기반, KS X 1001 완성형 2,350자 + 기호/영문/번역 사용 문자 100% 포함 총 2,575글리프)
 - **원본 파일 무손상 (`data_win32` 루즈 파일 방식)**: 대용량 `.cpk` 아카이브를 변조하거나 실행 파일(`.exe`)을 패치하지 않고, 게임 엔진의 `dlc\data_win32\` 오버라이드 경로에 2개 파일만 배치합니다.
 
 ---
@@ -17,7 +17,7 @@
 ## 설치 방법
 
 ### 방법 1: 자동 설치 (`install.bat`)
-1. [Releases](../../releases)에서 `NSUNS3-HD-Korean-Patch-v1.0.0.zip`을 다운로드하고 압축을 풉니다.
+1. [Releases](../../releases)에서 최신 릴리즈 ZIP (`NSUNS3-HD-Korean-Patch-v1.0.2.zip`)을 다운로드하고 압축을 풉니다.
 2. **`install.bat`**을 실행합니다. (기본 Steam 설치 경로를 자동 탐색하며, 다른 드라이브에 설치된 경우 게임 폴더 경로를 입력할 수 있습니다.)
 3. Steam 라이브러리에서 게임을 실행할 때 **HD 버전 (`NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD`)**을 선택해 실행합니다.
    - Steam 게임 속성의 언어 설정은 **영어(English)**로 유지하세요.
@@ -50,8 +50,8 @@ pip install pillow numpy
 # 1. 원본 CPK에서 영어 messageInfo 추출 (xorshift128 복호화 + CRILAYLA 압축 해제)
 python tools/cpk_extract.py "D:\SteamLibrary\steamapps\common\NARUTO SHIPPUDEN Ultimate Ninja STORM 3 Full Burst\dlc\data\disc\dataRegion.cpk" --out extracted
 
-# 2. 번역 사전(translations/ko_kr.json)으로 messageInfo.bin.xfbin 및 한글 폰트 빌드
-python tools/build_patch.py --orig-msg extracted/data/message/WIN64/eng/messageInfo.bin.xfbin
+# 2. 번역 사전(translations/ko_kr.json)과 OFL 한글 폰트(예: NanumGothic-Bold.ttf)로 패치 빌드
+python tools/build_patch.py --orig-msg extracted/data/message/WIN64/eng/messageInfo.bin.xfbin --ttf NanumGothic-Bold.ttf
 ```
 
 ---
@@ -72,6 +72,7 @@ python tools/build_patch.py --orig-msg extracted/data/message/WIN64/eng/messageI
 
 ## 라이선스 및 안내
 
-- 본 프로젝트의 도구 스크립트 및 한국어 번역 데이터는 MIT 라이선스로 공개됩니다.
+- 본 프로젝트의 도구 스크립트 및 한국어 번역 데이터는 MIT 라이선스([LICENSE](LICENSE))로 공개됩니다.
+- 패치에 포함된 한글 폰트 아틀라스(`xfgame_cmn.fnt.xfbin`)는 네이버 **나눔고딕(NanumGothic Bold)**을 기반으로 제작되었으며 **SIL Open Font License 1.1**([LICENSE-FONT-OFL.txt](LICENSE-FONT-OFL.txt))을 따릅니다.
 - 게임 원본 리소스 및 저작권은 BANDAI NAMCO Entertainment 및 CyberConnect2에 있으며, 본 저장소는 비영리 유저 한국어화 목적으로 제작되었습니다.
 - EULA(최종 사용자 라이선스 계약) 본문 및 상표/제품명, 게임 내 `**No Translation (...)**` 더미 문자열은 원문을 유지했습니다.
