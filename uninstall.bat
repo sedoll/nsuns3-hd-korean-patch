@@ -28,9 +28,9 @@ if exist "%GAME_DIR%\dlc\data_win32\message\WIN64\eng\messageInfo.bin.xfbin" (
     del /F /Q "%GAME_DIR%\dlc\data_win32\message\WIN64\eng\messageInfo.bin.xfbin"
     echo 삭제: dlc\data_win32\message\WIN64\eng\messageInfo.bin.xfbin
 )
-if exist "%GAME_DIR%\dlc\data_win32\ui\font\xfgame_cmn.fnt.xfbin" (
-    del /F /Q "%GAME_DIR%\dlc\data_win32\ui\font\xfgame_cmn.fnt.xfbin"
-    echo 삭제: dlc\data_win32\ui\font\xfgame_cmn.fnt.xfbin
+if exist "%GAME_DIR%\dlc\data_win32\ui" (
+    rmdir /S /Q "%GAME_DIR%\dlc\data_win32\ui"
+    echo 삭제: dlc\data_win32\ui (폰트 및 한국어 UI 이미지 전체)
 )
 
 echo.

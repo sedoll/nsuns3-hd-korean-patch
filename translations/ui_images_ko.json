@@ -1,0 +1,6131 @@
+{
+  "data/ui/adv/dcs/eng/adv_dcs_text00.xfbin#0": {
+    "en": "Ultimate Decision",
+    "ko": "궁극의 선택",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/adv/dcs/eng/adv_dcs_text00.xfbin#1": {
+    "en": "Hero / Legend",
+    "ko": "영웅 / 호걸",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "multi-sprite (2 separate UV banners: Hero, Legend)"
+  },
+  "data/ui/adv/dcs/eng/adv_dcs_text00.xfbin#2": {
+    "en": "Lv.",
+    "ko": "Lv.",
+    "style": "brush_blue",
+    "skip": true,
+    "note": "abbreviation label only (Lv.)"
+  },
+  "data/ui/adv/dcs/eng/adv_dcs_text00.xfbin#3": {
+    "en": "Lv.",
+    "ko": "Lv.",
+    "style": "brush_orange_red",
+    "skip": true,
+    "note": "abbreviation label only (Lv.)"
+  },
+  "data/ui/adv/eng/adv_text00.xfbin#0": {
+    "en": "Event Details / Collection / Ninja World Timeline / Tutorial / Item List / Friends List / Map / Wanted List / Main Events / Team Formation / Special Mission Events / Frog Stone / Request Events",
+    "ko": "이벤트 상세 / 컬렉션 / 닌계 연표 / 튜토리얼 / 아이템 목록 / 친구 목록 / 지도 / 수배서 목록 / 메인 이벤트 / 팀 편성 / 특별 의뢰 이벤트 / 개구리 석상 / 의뢰 이벤트",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/adv/eng/adv_text00.xfbin#1": {
+    "en": "Achieved",
+    "ko": "달성",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/adv/eng/adv_text00.xfbin#2": {
+    "en": "Failed",
+    "ko": "실패",
+    "style": "reggae_blue_grad",
+    "skip": false
+  },
+  "data/ui/boss/00/eng/boss00_text00.xfbin#0": {
+    "en": "Attack",
+    "ko": "공격",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/boss/00/eng/boss00_text00.xfbin#1": {
+    "en": "DANGER",
+    "ko": "위험",
+    "style": "framed_banner",
+    "skip": false
+  },
+  "data/ui/boss/eng/duel_boss_text00.xfbin#0": {
+    "en": "Ultimate Jutsu\nActivated",
+    "ko": "오의\n발동",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/boss/eng/duel_boss_text00.xfbin#1": {
+    "en": "Secret Action",
+    "ko": "시크릿 액션",
+    "style": "brush_green",
+    "skip": false
+  },
+  "data/ui/boss/eng/duel_boss_text00.xfbin#2": {
+    "en": "Success!",
+    "ko": "성공!",
+    "style": "brush_yellow",
+    "skip": false
+  },
+  "data/ui/boss/eng/duel_boss_text00.xfbin#3": {
+    "en": "Secret Factor",
+    "ko": "시크릿 팩터",
+    "style": "brush_blue",
+    "skip": false
+  },
+  "data/ui/card/eng/card_text00.xfbin#0": {
+    "en": "N / R / SR / UR / SC / Rank / 0123456789 / MAX",
+    "ko": "N / R / SR / UR / SC / 랭크 / 0123456789 / MAX",
+    "style": "serif_white_shadow",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/cmission/eng/cmission_text00.xfbin#0": {
+    "en": "Image Obtained!",
+    "ko": "이미지 획득!",
+    "style": "brush_yellow",
+    "skip": false
+  },
+  "data/ui/cmission/eng/cmission_text00.xfbin#1": {
+    "en": "Challenge Missions",
+    "ko": "챌린지 미션",
+    "style": "brush_white_tilted",
+    "skip": false
+  },
+  "data/ui/cmission/eng/cmission_text00.xfbin#2": {
+    "en": "Drop! Watch out!",
+    "ko": "추락! 주의!",
+    "style": "framed_banner",
+    "skip": false
+  },
+  "data/ui/cmission/eng/cmission_text00.xfbin#3": {
+    "en": "Challenge Missions",
+    "ko": "챌린지 미션",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/cmn/eng/xcmn_text00.xfbin#0": {
+    "en": "",
+    "ko": "",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "pure icons (attack/guard kunai icons, no text)"
+  },
+  "data/ui/cmn/eng/xcmn_text00.xfbin#1": {
+    "en": "1P / 2P / 3P / 4P / 5P / 6P / 7P / 8P / COM",
+    "ko": "1P / 2P / 3P / 4P / 5P / 6P / 7P / 8P / COM",
+    "style": "brush_white",
+    "skip": true,
+    "note": "player/COM indicator labels only"
+  },
+  "data/ui/cmn/eng/xcmn_text00.xfbin#2": {
+    "en": "1P / 2P / 3P / 4P / 5P / 6P / 7P / 8P",
+    "ko": "1P / 2P / 3P / 4P / 5P / 6P / 7P / 8P",
+    "style": "serif_white_shadow",
+    "skip": true,
+    "note": "player number labels only"
+  },
+  "data/ui/cmn/eng/xcmn_text00.xfbin#3": {
+    "en": "COM",
+    "ko": "COM",
+    "style": "serif_white_shadow",
+    "skip": true,
+    "note": "COM indicator label only"
+  },
+  "data/ui/collection/eng/collection_text00.xfbin#0": {
+    "en": "Audio",
+    "ko": "오디오",
+    "style": "gothic_blue_glow",
+    "skip": false
+  },
+  "data/ui/collection/eng/collection_text00.xfbin#1": {
+    "en": "Music",
+    "ko": "음악",
+    "style": "gothic_blue_glow",
+    "skip": false
+  },
+  "data/ui/collection/eng/collection_text00.xfbin#2": {
+    "en": "Ninja Info Card Picture",
+    "ko": "닌자 정보 카드 이미지",
+    "style": "gothic_blue_glow",
+    "skip": false
+  },
+  "data/ui/collection/eng/collection_text00.xfbin#3": {
+    "en": "Title",
+    "ko": "칭호",
+    "style": "gothic_blue_glow",
+    "skip": false
+  },
+  "data/ui/collection/eng/collection_text00.xfbin#4": {
+    "en": "Substitution Item",
+    "ko": "바꿔치기 아이템",
+    "style": "gothic_blue_glow",
+    "skip": false
+  },
+  "data/ui/collection/eng/collection_text00.xfbin#5": {
+    "en": "Enter Password",
+    "ko": "비밀번호 입력",
+    "style": "gothic_blue_glow",
+    "skip": false
+  },
+  "data/ui/collection/eng/collection_text00.xfbin#6": {
+    "en": "Ultimate Jutsu / Audio / Music / Figure / Ninja Info Card Picture / Title / Substitution Item / Enter Password",
+    "ko": "오의 / 오디오 / 음악 / 피규어 / 닌자 정보 카드 이미지 / 칭호 / 바꿔치기 아이템 / 비밀번호 입력",
+    "style": "gothic_blue_glow",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/collection/eng/collection_text00.xfbin#7": {
+    "en": "Ultimate Jutsu / Audio / Music / Figure / Ninja Info Card Picture / Title / Substitution Item / Enter Password",
+    "ko": "오의 / 오디오 / 음악 / 피규어 / 닌자 정보 카드 이미지 / 칭호 / 바꿔치기 아이템 / 비밀번호 입력",
+    "style": "serif_white_shadow",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/collection/eng/collection_text00.xfbin#8": {
+    "en": "Collection",
+    "ko": "컬렉션",
+    "style": "brush_white_tilted",
+    "skip": false
+  },
+  "data/ui/crsel/eng/crsel_text00.xfbin#0": {
+    "en": "Character\nSelect",
+    "ko": "캐릭터\n선택",
+    "style": "brush_white_tilted",
+    "skip": false
+  },
+  "data/ui/duel/eng/duel_adv_cmntext00.xfbin#0": {
+    "en": "Completed / Failed",
+    "ko": "달성 / 실패",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "multi-sprite (2 separate UV banners: Completed, Failed)"
+  },
+  "data/ui/duel/eng/duel_adv_cmntext00.xfbin#1": {
+    "en": "Mission Complete",
+    "ko": "임무 달성",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/duel/eng/duel_adv_cmntext00.xfbin#2": {
+    "en": "Begin Mission",
+    "ko": "임무 개시",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/duel/eng/duel_adv_cmntext00.xfbin#3": {
+    "en": "Mission Failed",
+    "ko": "임무 실패",
+    "style": "brush_blue",
+    "skip": false
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#0": {
+    "en": "Ultimate Jutsu Finish Chance! / Extra Hit Support Chance!",
+    "ko": "오의 피니시 찬스! / 추가 타격 서포트 찬스!",
+    "style": "brush_yellow",
+    "skip": true,
+    "note": "multi-sprite (2 separate UV callouts)"
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#1": {
+    "en": "Guard / Support",
+    "ko": "가드 / 서포트",
+    "style": "brush_blue",
+    "skip": true,
+    "note": "multi-sprite (2 separate UV labels: Guard, Support)"
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#2": {
+    "en": "72345 06789",
+    "ko": "72345 06789",
+    "style": "brush_blue",
+    "skip": true,
+    "note": "digit sprites only"
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#3": {
+    "en": "72345 06789",
+    "ko": "72345 06789",
+    "style": "brush_orange_red",
+    "skip": true,
+    "note": "digit sprites only"
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#4": {
+    "en": "",
+    "ko": "",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "pure graphic/effect sprites, no text"
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#5": {
+    "en": "Hits!",
+    "ko": "히트!",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#6": {
+    "en": "Team!!",
+    "ko": "팀!!",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#7": {
+    "en": "Draw / Time Up",
+    "ko": "무승부 / 타임 업",
+    "style": "brush_green",
+    "skip": true,
+    "note": "multi-sprite (2 separate UV banners: Draw, Time Up)"
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#8": {
+    "en": "We have a winner!",
+    "ko": "승부 결정!",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#9": {
+    "en": "Go!",
+    "ko": "시작!",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#10": {
+    "en": "1P / 2P / 3P / 4P / 5P / 6P / 7P / 8P / WON / Defeated",
+    "ko": "1P / 2P / 3P / 4P / 5P / 6P / 7P / 8P / 승리 / 패배",
+    "style": "brush_orange_red",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#11": {
+    "en": "Conditions Breach",
+    "ko": "조건 위반",
+    "style": "brush_blue",
+    "skip": false
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#12": {
+    "en": "Ring Out / Ultimate Jutsu Finish",
+    "ko": "링 아웃 / 오의 피니시",
+    "style": "brush_orange_red",
+    "skip": true,
+    "note": "multi-sprite (2 separate UV banners: Ring Out, Ultimate Jutsu Finish)"
+  },
+  "data/ui/duel/eng/duel_text00.xfbin#13": {
+    "en": "Support\nDrive!!",
+    "ko": "서포트\n드라이브!!",
+    "style": "brush_yellow",
+    "skip": false
+  },
+  "data/ui/free/eng/free_top_text00.xfbin#0": {
+    "en": "Join / COM",
+    "ko": "참가 / COM",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "multi-sprite (2 separate circular button icons)"
+  },
+  "data/ui/free/eng/free_top_text00.xfbin#1": {
+    "en": "Free\nBattle",
+    "ko": "프리\n배틀",
+    "style": "brush_white_tilted",
+    "skip": false
+  },
+  "data/ui/free/eng/free_top_text00.xfbin#2": {
+    "en": "VS Battle / Survival / Tournament / Practice (unselected & selected)",
+    "ko": "VS 배틀 / 서바이벌 / 토너먼트 / 트레이닝",
+    "style": "brush_orange_red",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/free/eng/free_top_text00.xfbin#3": {
+    "en": "Challenge Missions (unselected & selected)",
+    "ko": "챌린지 미션",
+    "style": "brush_orange_red",
+    "skip": true,
+    "note": "multi-sprite (2-state UV sprite: unselected + selected)"
+  },
+  "data/ui/gp/eng/gp_burst_ope_text.xfbin#0": {
+    "en": "Burst Attack",
+    "ko": "버스트 어택",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/gp/eng/gp_burst_rank_text.xfbin#0": {
+    "en": "Success",
+    "ko": "성공",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/gp/eng/gp_burst_rank_text.xfbin#1": {
+    "en": "Good",
+    "ko": "우수",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/gp/eng/gp_burst_rank_text.xfbin#2": {
+    "en": "Excellent",
+    "ko": "최고",
+    "style": "brush_yellow",
+    "skip": false
+  },
+  "data/ui/load/eng/load_text00.xfbin#0": {
+    "en": "NOW LOADING...",
+    "ko": "로딩 중...",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/mdsel/eng/mdsel_text00.xfbin#0": {
+    "en": "Game Mode Select",
+    "ko": "게임 모드 선택",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/mdsel/eng/mdsel_text00.xfbin#1": {
+    "en": "Ultimate\nAdventure",
+    "ko": "얼티밋\n어드벤처",
+    "style": "brush_green",
+    "skip": false
+  },
+  "data/ui/mdsel/eng/mdsel_text00.xfbin#2": {
+    "en": "Free\nBattle",
+    "ko": "프리\n배틀",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/mdsel/eng/mdsel_text00.xfbin#3": {
+    "en": "Online\nBattle",
+    "ko": "온라인\n배틀",
+    "style": "brush_blue",
+    "skip": false
+  },
+  "data/ui/net/eng/net_cmn_text00.xfbin#0": {
+    "en": "BP",
+    "ko": "BP",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "icon/abbreviation only (BP badge + blank button)"
+  },
+  "data/ui/net/eng/net_text00.xfbin#0": {
+    "en": "Online\nBattle",
+    "ko": "온라인\n배틀",
+    "style": "brush_white_tilted",
+    "skip": false
+  },
+  "data/ui/net/eng/net_text00.xfbin#1": {
+    "en": "Exchanged Ninja Info Cards",
+    "ko": "교환한 닌자 정보 카드",
+    "style": "gothic_blue_glow",
+    "skip": false
+  },
+  "data/ui/net/eng/net_text00.xfbin#2": {
+    "en": "Fluid Change / Eliminate Losers (unselected & selected)",
+    "ko": "자유 교체 / 패자 탈락",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/net/eng/net_text00.xfbin#3": {
+    "en": "HOST / OFF / ON / FRIEND / OK / You",
+    "ko": "호스트 / OFF / ON / 친구 / OK / 나",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/net/eng/net_text00.xfbin#4": {
+    "en": "Sessions Found",
+    "ko": "검색된 세션",
+    "style": "gothic_blue_glow",
+    "skip": false
+  },
+  "data/ui/net/eng/net_text00.xfbin#5": {
+    "en": "Player Match / Ranked Match / Endless / Ninja World War Map / Tournament",
+    "ko": "플레이어 매치 / 랭크 매치 / 엔드리스 / 닌계대전 지도 / 토너먼트",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/nnp/eng/imageget00_text00.xfbin#0": {
+    "en": "Image Obtained!",
+    "ko": "이미지 획득!",
+    "style": "brush_yellow",
+    "skip": false
+  },
+  "data/ui/nnp/eng/nnp_text00.xfbin#0": {
+    "en": "All Routes",
+    "ko": "모든 루트",
+    "style": "framed_banner",
+    "skip": false
+  },
+  "data/ui/nnp/eng/nnp_text00.xfbin#1": {
+    "en": "Hero",
+    "ko": "영웅",
+    "style": "brush_blue",
+    "skip": false
+  },
+  "data/ui/nnp/eng/nnp_text00.xfbin#2": {
+    "en": "Legend",
+    "ko": "호걸",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/nnp/eng/nnp_text00.xfbin#3": {
+    "en": "Secret Action",
+    "ko": "시크릿 액션",
+    "style": "brush_green",
+    "skip": false
+  },
+  "data/ui/nnp/eng/nnp_text00.xfbin#4": {
+    "en": "Secret Factor",
+    "ko": "시크릿 팩터",
+    "style": "brush_blue",
+    "skip": false
+  },
+  "data/ui/result/eng/result_survival_text00.xfbin#0": {
+    "en": "Health recovery bonus",
+    "ko": "체력 회복 보너스",
+    "style": "gothic_blue_glow",
+    "skip": false
+  },
+  "data/ui/result/eng/result_text00.xfbin#0": {
+    "en": "Loser",
+    "ko": "패배",
+    "style": "brush_blue",
+    "skip": false
+  },
+  "data/ui/result/eng/result_text00.xfbin#1": {
+    "en": "Results",
+    "ko": "결과",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/result/eng/result_text00.xfbin#2": {
+    "en": "",
+    "ko": "",
+    "style": "brush_black_glow",
+    "skip": true,
+    "note": "pure particle/splatter texture, no text"
+  },
+  "data/ui/result/eng/result_text00.xfbin#3": {
+    "en": "Winner",
+    "ko": "승리",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/result/eng/result_text00.xfbin#4": {
+    "en": "Winner",
+    "ko": "승리",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/result/eng/result_win_text00.xfbin#0": {
+    "en": "win streak!",
+    "ko": "연승!",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#0": {
+    "en": "Sold Out",
+    "ko": "매진",
+    "style": "framed_banner",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#1": {
+    "en": "10% Discount Coupon",
+    "ko": "10% 할인 쿠폰",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#2": {
+    "en": "20% Discount Coupon",
+    "ko": "20% 할인 쿠폰",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#3": {
+    "en": "30% Discount Coupon",
+    "ko": "30% 할인 쿠폰",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#4": {
+    "en": "70% Discount Coupon",
+    "ko": "70% 할인 쿠폰",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#5": {
+    "en": "90% Discount Coupon",
+    "ko": "90% 할인 쿠폰",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#6": {
+    "en": "Free Purchase Coupon",
+    "ko": "무료 구매 쿠폰",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#7": {
+    "en": "50% Discount Coupon",
+    "ko": "50% 할인 쿠폰",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#8": {
+    "en": "Item Name",
+    "ko": "아이템명",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#9": {
+    "en": "Owned",
+    "ko": "보유",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#10": {
+    "en": "Price",
+    "ko": "가격",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#11": {
+    "en": "coupons",
+    "ko": "쿠폰",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#12": {
+    "en": "Buy",
+    "ko": "구매",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#13": {
+    "en": "Sell",
+    "ko": "판매",
+    "style": "reggae_blue_grad",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#14": {
+    "en": "To Buy",
+    "ko": "구매",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#15": {
+    "en": "To Sell",
+    "ko": "판매",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#16": {
+    "en": "Ryo",
+    "ko": "료",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#17": {
+    "en": "Total Amount",
+    "ko": "합계 금액",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#18": {
+    "en": "Buy (unselected & selected)",
+    "ko": "구매",
+    "style": "reggae_blue_grad",
+    "skip": true,
+    "note": "multi-sprite (2-state UV sprite: unselected + selected)"
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#19": {
+    "en": "Discount purchase (unselected & selected)",
+    "ko": "할인 구매",
+    "style": "reggae_blue_grad",
+    "skip": true,
+    "note": "multi-sprite (2-state UV sprite: unselected + selected)"
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#20": {
+    "en": "Eat Ramen (unselected & selected)",
+    "ko": "라멘 먹기",
+    "style": "reggae_blue_grad",
+    "skip": true,
+    "note": "multi-sprite (2-state UV sprite: unselected + selected)"
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#21": {
+    "en": "Sell (unselected & selected)",
+    "ko": "판매",
+    "style": "reggae_blue_grad",
+    "skip": true,
+    "note": "multi-sprite (2-state UV sprite: unselected + selected)"
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#22": {
+    "en": "Ichiraku Ramen Shop",
+    "ko": "일락 라멘",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#23": {
+    "en": "Item Shop Hagakure",
+    "ko": "도구점 하가쿠레",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#24": {
+    "en": "Item Shop Karakuri",
+    "ko": "도구점 카라쿠리",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#25": {
+    "en": "Peddler",
+    "ko": "행상인",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#26": {
+    "en": "General Store Bandai",
+    "ko": "만물상 반다이",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#27": {
+    "en": "Shop",
+    "ko": "상점",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#28": {
+    "en": "Number (Ascending)",
+    "ko": "번호순 (오름차순)",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#29": {
+    "en": "By Element",
+    "ko": "속성별",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#30": {
+    "en": "Number (Descending)",
+    "ko": "번호순 (내림차순)",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#31": {
+    "en": "Rarity (Rarest First)",
+    "ko": "희귀도순 (높은 순)",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#32": {
+    "en": "Rarity (Least Rare First)",
+    "ko": "희귀도순 (낮은 순)",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/shop/eng/shop_text00.xfbin#33": {
+    "en": "Newest",
+    "ko": "최신순",
+    "style": "serif_white_shadow",
+    "skip": false
+  },
+  "data/ui/survival/eng/survival_text00.xfbin#0": {
+    "en": "Course Cleared",
+    "ko": "코스 클리어",
+    "style": "brush_yellow",
+    "skip": false
+  },
+  "data/ui/survival/eng/survival_text00.xfbin#1": {
+    "en": "1P / 2P / 3P / 4P / 5P / 6P / 7P / 8P / COM",
+    "ko": "1P / 2P / 3P / 4P / 5P / 6P / 7P / 8P / COM",
+    "style": "serif_white_shadow",
+    "skip": true,
+    "note": "player/COM indicator labels only"
+  },
+  "data/ui/title/WIN64/eng/title_text00.xfbin#0": {
+    "en": "Start with the START button.",
+    "ko": "START 버튼을 눌러 시작하세요.",
+    "style": "reggae_blue_grad",
+    "skip": false
+  },
+  "data/ui/tonmt/eng/tonmt_text00.xfbin#0": {
+    "en": "2nd / 3rd / 4th",
+    "ko": "2위 / 3위 / 4위",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/tonmt/eng/tonmt_text00.xfbin#1": {
+    "en": "Champion",
+    "ko": "우승",
+    "style": "brush_yellow",
+    "skip": false
+  },
+  "data/ui/tonmt/eng/tonmt_text00.xfbin#2": {
+    "en": "1P / 2P / 3P / 4P / 5P / 6P / 7P / 8P / COM",
+    "ko": "1P / 2P / 3P / 4P / 5P / 6P / 7P / 8P / COM",
+    "style": "serif_white_shadow",
+    "skip": true,
+    "note": "player/COM indicator labels only"
+  },
+  "data/ui/tonmt/eng/tonmt_text00.xfbin#3": {
+    "en": "Condition 1 / Condition 2",
+    "ko": "조건 1 / 조건 2",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "multi-sprite (2 separate UV banners: Condition 1, Condition 2)"
+  },
+  "data/ui/tonmt/eng/tonmt_text00.xfbin#4": {
+    "en": "Final",
+    "ko": "결승",
+    "style": "brush_orange_red",
+    "skip": false
+  },
+  "data/ui/tonmt/eng/tonmt_text00.xfbin#5": {
+    "en": "Free Tournament / Perpetual Change Tournament / Challenge Tournament",
+    "ko": "프리 토너먼트 / 변동 룰 토너먼트 / 챌린지 토너먼트",
+    "style": "serif_white_shadow",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/tutorial/WIN64/eng/adv_tutorial03.xfbin#0": {
+    "en": "Lv. 1",
+    "ko": "Lv. 1",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "tutorial screenshot illustration with Lv. 1 only"
+  },
+  "data/ui/tutorial/WIN64/eng/adv_tutorial07.xfbin#0": {
+    "en": "",
+    "ko": "",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "tutorial screenshot illustration, no text"
+  },
+  "data/ui/tutorial/WIN64/eng/adv_tutorial09.xfbin#0": {
+    "en": "Lv. 2",
+    "ko": "Lv. 2",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "tutorial screenshot illustration with Lv. 2 only"
+  },
+  "data/ui/tutorial/WIN64/eng/adv_tutorial11.xfbin#0": {
+    "en": "",
+    "ko": "",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "tutorial screenshot illustration, no text"
+  },
+  "data/ui/tutorial/WIN64/eng/boss_tutorial07.xfbin#0": {
+    "en": "",
+    "ko": "",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "tutorial screenshot illustration, no text"
+  },
+  "data/ui/tutorial/WIN64/eng/boss_tutorial08.xfbin#0": {
+    "en": "DANGER",
+    "ko": "위험",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "tutorial screenshot illustration (contains DANGER overlay)"
+  },
+  "data/ui/tutorial/WIN64/eng/boss_tutorial19.xfbin#0": {
+    "en": "Secret Action",
+    "ko": "시크릿 액션",
+    "style": "framed_banner",
+    "skip": true,
+    "note": "tutorial screenshot illustration (contains Secret Action overlay)"
+  },
+  "data/ui/vs/eng/vs_text00.xfbin#0": {
+    "en": "Final / Semifinal / First Battle / Battle",
+    "ko": "결승 / 준결승 / 제1회전 / 배틀",
+    "style": "brush_orange_red",
+    "skip": true,
+    "note": "multi-sprite"
+  },
+  "data/ui/adv_title/eng/adv_title00.xfbin#0": {
+    "en": "Prologue",
+    "ko": "서장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title00.xfbin#1": {
+    "en": "Nine Tails Attacks",
+    "ko": "구미 습격",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title01.xfbin#0": {
+    "en": "Chapter 1",
+    "ko": "제1장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title01.xfbin#1": {
+    "en": "The Five Kage Summit",
+    "ko": "5카게 회담",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title02.xfbin#0": {
+    "en": "Chapter 2",
+    "ko": "제2장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title02.xfbin#1": {
+    "en": "Team 7 Assembles",
+    "ko": "제7반 집결",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title03.xfbin#0": {
+    "en": "Chapter 3",
+    "ko": "제3장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title03.xfbin#1": {
+    "en": "Two Jinchuriki",
+    "ko": "두 명의 인주력",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title04.xfbin#0": {
+    "en": "Chapter 4",
+    "ko": "제4장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title04.xfbin#1": {
+    "en": "The Birth of Naruto",
+    "ko": "나루토 탄생",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title05.xfbin#0": {
+    "en": "Chapter 5",
+    "ko": "제5장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title05.xfbin#1": {
+    "en": "Plotting Behind the Scenes",
+    "ko": "암약하는 자들",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title06.xfbin#0": {
+    "en": "Chapter 6",
+    "ko": "제6장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title06.xfbin#1": {
+    "en": "The Outbreak of War",
+    "ko": "전쟁 발발",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title07.xfbin#0": {
+    "en": "Chapter 7",
+    "ko": "제7장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title07.xfbin#1": {
+    "en": "Mortal Combat on the Coast",
+    "ko": "해안의 사투",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title08.xfbin#0": {
+    "en": "Chapter 8",
+    "ko": "제8장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title08.xfbin#1": {
+    "en": "Two Suns",
+    "ko": "두 개의 태양",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title09.xfbin#0": {
+    "en": "Chapter 9",
+    "ko": "제9장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title09.xfbin#1": {
+    "en": "Fight of the Kage",
+    "ko": "카게들의 싸움",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title10.xfbin#0": {
+    "en": "Final Chapter",
+    "ko": "최종장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title10.xfbin#1": {
+    "en": "The Way to Peace",
+    "ko": "평화로 향하는 길",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title11.xfbin#0": {
+    "en": "Fragment",
+    "ko": "단장",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title11.xfbin#1": {
+    "en": "Eternal Mangekyo",
+    "ko": "영원한 만화경",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title12.xfbin#0": {
+    "en": "Fragment:True Legend",
+    "ko": "단장: 진정한 전설",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_title12.xfbin#1": {
+    "en": "The Uchiha Brothers",
+    "ko": "우치하 형제",
+    "style": "adv_title_black_glow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend00.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend00.xfbin#2": {
+    "en": "Prologue\nNine Tails Attacks",
+    "ko": "서장\n구미 습격",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend01.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend01.xfbin#2": {
+    "en": "Chapter 1\nThe Five Kage Summit",
+    "ko": "제1장\n5카게 회담",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend02.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend02.xfbin#2": {
+    "en": "Chapter 2\nTeam 7 Assembles",
+    "ko": "제2장\n제7반 집결",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend03.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend03.xfbin#2": {
+    "en": "Chapter 3\nTwo Jinchuriki",
+    "ko": "제3장\n두 명의 인주력",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend04.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend04.xfbin#2": {
+    "en": "Chapter 4\nThe Birth of Naruto",
+    "ko": "제4장\n나루토 탄생",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend05.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend05.xfbin#2": {
+    "en": "Chapter 5\nPlotting Behind the Scenes",
+    "ko": "제5장\n암약하는 자들",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend06.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend06.xfbin#2": {
+    "en": "Chapter 6\nThe Outbreak of War",
+    "ko": "제6장\n전쟁 발발",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend07.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend07.xfbin#2": {
+    "en": "Chapter 7\nMortal Combat on the Coast",
+    "ko": "제7장\n해안의 사투",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend08.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend08.xfbin#2": {
+    "en": "Chapter 8\nTwo Suns",
+    "ko": "제8장\n두 개의 태양",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend09.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend09.xfbin#2": {
+    "en": "Chapter 9\nFight of the Kage",
+    "ko": "제9장\n카게들의 싸움",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend10.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend10.xfbin#2": {
+    "en": "Final Chapter\nThe Way to Peace",
+    "ko": "최종장\n평화로 향하는 길",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend11.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend11.xfbin#2": {
+    "en": "Fragment\nEternal Mangekyo",
+    "ko": "단장\n영원한 만화경",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend12.xfbin#0": {
+    "en": "DONE",
+    "ko": "완결",
+    "style": "brush_white",
+    "skip": false
+  },
+  "data/ui/adv_title/eng/adv_titleend12.xfbin#2": {
+    "en": "Fragment:True Legend\nThe Uchiha Brothers",
+    "ko": "단장: 진정한 전설\n우치하 형제",
+    "style": "adv_title_white_shadow",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name01.xfbin#0": {
+    "en": "Hidden Leaf Village",
+    "ko": "나뭇잎 마을",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name02.xfbin#0": {
+    "en": "Hidden Leaf Village (Destroyed)",
+    "ko": "나뭇잎 마을 (붕괴)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name03.xfbin#0": {
+    "en": "Hidden Leaf Ruined Land",
+    "ko": "나뭇잎 폐허",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name04.xfbin#0": {
+    "en": "Site of Planetary Devastation",
+    "ko": "지폭천성 유적",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name05.xfbin#0": {
+    "en": "Hidden Leaf Village (Reconstruction)",
+    "ko": "나뭇잎 마을 (재건 중)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name06.xfbin#0": {
+    "en": "Hidden Leaf Village (Part 1)",
+    "ko": "나뭇잎 마을 (소년편)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name07.xfbin#0": {
+    "en": "Training Field (Day)",
+    "ko": "연습장 (낮)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name08.xfbin#0": {
+    "en": "The Forest of Death",
+    "ko": "죽음의 숲",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name09.xfbin#0": {
+    "en": "Hidden Leaf Forest (Day)",
+    "ko": "나뭇잎의 숲 (낮)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name10.xfbin#0": {
+    "en": "Forest of Quiet Movement (Evening)",
+    "ko": "정동의 숲 (저녁)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name11.xfbin#0": {
+    "en": "Forest of Dead Trees",
+    "ko": "고목의 숲",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name12.xfbin#0": {
+    "en": "Grassy Waves Prairie (Night)",
+    "ko": "풀물결 초원 (밤)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name13.xfbin#0": {
+    "en": "Hidden Sand Village",
+    "ko": "모래 마을",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name14.xfbin#0": {
+    "en": "Hidden Sand Gate",
+    "ko": "모래 마을 입구",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name15.xfbin#0": {
+    "en": "Five-Seal Barrier Cliff",
+    "ko": "오봉결계 절벽",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name16.xfbin#0": {
+    "en": "The Akatsuki Hideout",
+    "ko": "아카츠키 아지트",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name17.xfbin#0": {
+    "en": "Orochimaru's Hideout (Destroyed)",
+    "ko": "오로치마루의 아지트 (붕괴)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name18.xfbin#0": {
+    "en": "The Uchiha Hideout",
+    "ko": "우치하 아지트",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name19.xfbin#0": {
+    "en": "Hidden Rain Village (Upper)",
+    "ko": "비 마을 (상층)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name20.xfbin#0": {
+    "en": "Hidden Rain Village (Lower)",
+    "ko": "비 마을 (하층)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name21.xfbin#0": {
+    "en": "Mount Myoboku",
+    "ko": "묘목산",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name22.xfbin#0": {
+    "en": "The Great Naruto Bridge",
+    "ko": "나루토 대교",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name23.xfbin#0": {
+    "en": "Chunin Exams Prelims Stage",
+    "ko": "중급 닌자 시험 예선장",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name24.xfbin#0": {
+    "en": "Chunin Exams Finals Stage",
+    "ko": "중급 닌자 시험 본선장",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name25.xfbin#0": {
+    "en": "Lookout Tower",
+    "ko": "망루",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name26.xfbin#0": {
+    "en": "Inn Town",
+    "ko": "역참 마을",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name27.xfbin#0": {
+    "en": "The Final Valley (Rainy)",
+    "ko": "종말의 계곡 (비)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name28.xfbin#0": {
+    "en": "Five Kage Summit Venue",
+    "ko": "5카게 회담장",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name29.xfbin#0": {
+    "en": "Samurai Bridge (On)",
+    "ko": "사무라이 다리 (위)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name30.xfbin#0": {
+    "en": "Samurai Bridge (Under)",
+    "ko": "사무라이 다리 (아래)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name31.xfbin#0": {
+    "en": "Great Snowfield of Iron",
+    "ko": "철의 대설원",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name32.xfbin#0": {
+    "en": "Mountain Graveyard",
+    "ko": "산악의 묘지",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name33.xfbin#0": {
+    "en": "Storm Cloud Ravine",
+    "ko": "운뢰협",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name34.xfbin#0": {
+    "en": "The Waterfall of Truth (Day)",
+    "ko": "진실의 폭포 (낮)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name35.xfbin#0": {
+    "en": "The Waterfall of Truth (Evening)",
+    "ko": "진실의 폭포 (저녁)",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name36.xfbin#0": {
+    "en": "The Tailed Beast Ruins",
+    "ko": "미수의 유적",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name37.xfbin#0": {
+    "en": "Lightning Desert",
+    "ko": "번개 사막",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name38.xfbin#0": {
+    "en": "Crashing Waves Coast",
+    "ko": "격랑의 해안",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name39.xfbin#0": {
+    "en": "The Wasteland at Dawn",
+    "ko": "새벽의 황야",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_name40.xfbin#0": {
+    "en": "Great Ninja War Battlefield",
+    "ko": "닌자대전 전장",
+    "style": "msel_serif_white",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_text00.xfbin#0": {
+    "en": "Drop! Watch out!",
+    "ko": "낙하 주의!",
+    "style": "msel_brush_red",
+    "skip": false
+  },
+  "data/ui/msel/eng/msel_text00.xfbin#1": {
+    "en": "Select\nStage",
+    "ko": "스테이지\n선택",
+    "style": "msel_brush_white",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_1akm00.xfbin#0": {
+    "en": "Kiba's Ninja Hound\nAkamaru",
+    "ko": "키바의 닌자견\n아카마루",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_1hkg00.xfbin#0": {
+    "en": "The Third Hokage\nHiruzen Sarutobi",
+    "ko": "3대 호카게\n사루토비 히루젠",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_1szn00.xfbin#0": {
+    "en": "Tsunade's Aide\nShizune",
+    "ko": "츠나데의 측근\n시즈네",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2akt00.xfbin#0": {
+    "en": "Tsuchikage's Aide\nAkatsuchi",
+    "ko": "츠치카게의 측근\n아카츠치",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2aox00.xfbin#0": {
+    "en": "Mizukage's Aide\nAo",
+    "ko": "미즈카게의 측근\n아오",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2aox01.xfbin#0": {
+    "en": "Sensor Division Leader\nAo",
+    "ko": "감지 부대 대장\n아오",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2asm00.xfbin#0": {
+    "en": "Leaf Jonin\nAsuma Sarutobi",
+    "ko": "나뭇잎 마을 상급 닌자\n사루토비 아스마",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2ddw00.xfbin#0": {
+    "en": "Akatsuki\nDeidara",
+    "ko": "아카츠키\n데이다라",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2dnz00.xfbin#0": {
+    "en": "Sixth Hokage Candidate\nDanzo Shimura",
+    "ko": "6대 호카게 후보\n시무라 단조",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2fou00.xfbin#0": {
+    "en": "The Fourth Hokage\nMinato Namikaze",
+    "ko": "4대 호카게\n나미카제 미나토",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2fuu00.xfbin#0": {
+    "en": "Danzo's Aide\nFoo",
+    "ko": "단조의 측근\n후",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2gar00.xfbin#0": {
+    "en": "Fifth Kazekage\nGaara",
+    "ko": "5대 카제카게\n가아라",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2gar01.xfbin#0": {
+    "en": "Fifth Kazekage\nGaara",
+    "ko": "5대 카제카게\n가아라",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2gar02.xfbin#0": {
+    "en": "Regiment and Fourth Company Leader\nGaara",
+    "ko": "연대장 겸 제4부대 대장\n가아라",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2guy00.xfbin#0": {
+    "en": "Team Guy Leader\nMight Guy",
+    "ko": "가이 반 대장\n마이트 가이",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2hnt00.xfbin#0": {
+    "en": "Member of 2nd Company\nHinata Hyuga",
+    "ko": "제2부대 대원\n휴우가 히나타",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2ino00.xfbin#0": {
+    "en": "Member of 5th Company\nIno Yamanaka",
+    "ko": "제5부대 대원\n야마나카 이노",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2irk00.xfbin#0": {
+    "en": "Naruto's Master\nIruka Umino",
+    "ko": "나루토의 스승\n우미노 이루카",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2itc00.xfbin#0": {
+    "en": "Akatsuki\nItachi Uchiha",
+    "ko": "아카츠키\n우치하 이타치",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2jry00.xfbin#0": {
+    "en": "The Legendary Sannin\nJiraiya",
+    "ko": "전설의 3닌자\n지라이야",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2jug00.xfbin#0": {
+    "en": "Taka\nJugo",
+    "ko": "매\n쥬고",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2kar00.xfbin#0": {
+    "en": "Taka\nKarin",
+    "ko": "매\n카린",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2kbt00.xfbin#0": {
+    "en": "Orochimaru's Former Aide\nKabuto Yakushi",
+    "ko": "오로치마루의 전 측근\n야쿠시 카부토",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2kib00.xfbin#0": {
+    "en": "Member of Team Kurenai\nKiba Inuzuka",
+    "ko": "쿠레나이 반 소속\n이누즈카 키바",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2kks00.xfbin#0": {
+    "en": "Team Kakashi Leader\nKakashi Hatake",
+    "ko": "카카시 반 대장\n하타케 카카시",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2kks01.xfbin#0": {
+    "en": "Third Company Leader\nKakashi Hatake",
+    "ko": "제3부대 대장\n하타케 카카시",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2klb00.xfbin#0": {
+    "en": "The Eight-Tails' Jinchuriki\nKiller Bee",
+    "ko": "팔미의 인주력\n킬러 비",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2knk00.xfbin#0": {
+    "en": "Kazekage's Aide\nKankuro",
+    "ko": "카제카게의 측근\n칸쿠로",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2knk01.xfbin#0": {
+    "en": "Commando Unit Leader\nKankuro",
+    "ko": "기습 부대 대장\n칸쿠로",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2knn00.xfbin#0": {
+    "en": "Former Akatsuki\nKonan",
+    "ko": "전 아카츠키\n코난",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2krt00.xfbin#0": {
+    "en": "Tsuchikage's Aide\nKurotsuchi",
+    "ko": "츠치카게의 측근\n쿠로츠치",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2ksm00.xfbin#0": {
+    "en": "Akatsuki\nKisame Hoshigaki",
+    "ko": "아카츠키\n호시가키 키사메",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2kzw00.xfbin#0": {
+    "en": "Akatsuki\nKakuzu",
+    "ko": "아카츠키\n카쿠즈",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2mdv00.xfbin#0": {
+    "en": "Akatsuki\nMadara Uchiha",
+    "ko": "아카츠키\n우치하 마다라",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2mkg00.xfbin#0": {
+    "en": "Fifth Mizukage\nMei Terumi",
+    "ko": "5대 미즈카게\n테루미 메이",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2nej00.xfbin#0": {
+    "en": "Member of 2nd Company\nNeji Hyuga",
+    "ko": "제2부대 대원\n휴우가 네지",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2nrt00.xfbin#0": {
+    "en": "Member of Team Kakashi\nNaruto Uzumaki",
+    "ko": "카카시 반 소속\n우즈마키 나루토",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2roc00.xfbin#0": {
+    "en": "Member of Team Guy\nRock Lee",
+    "ko": "가이 반 소속\n록 리",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2sai00.xfbin#0": {
+    "en": "Member of Team Kakashi\nSai",
+    "ko": "카카시 반 소속\n사이",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2scw00.xfbin#0": {
+    "en": "Akatsuki\nSasori",
+    "ko": "아카츠키\n사소리",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2see00.xfbin#0": {
+    "en": "Raikage's Aide\nCee",
+    "ko": "라이카게의 측근\n시",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2sgt00.xfbin#0": {
+    "en": "Taka\nSuigetsu Hozuki",
+    "ko": "매\n호즈키 스이게츠",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2sik00.xfbin#0": {
+    "en": "Member of 4th Company\nShikamaru Nara",
+    "ko": "제4부대 대원\n나라 시카마루",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2sin00.xfbin#0": {
+    "en": "Member of 5th Company\nShino Aburame",
+    "ko": "제5부대 대원\n아부라메 시노",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2skr00.xfbin#0": {
+    "en": "Member of Team Kakashi\nSakura Haruno",
+    "ko": "카카시 반 소속\n하루노 사쿠라",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2ssk00.xfbin#0": {
+    "en": "Taka\nSasuke Uchiha",
+    "ko": "매\n우치하 사스케",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2tjr00.xfbin#0": {
+    "en": "Mizukage's Aide\nChojuro",
+    "ko": "미즈카게의 측근\n쵸주로",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2tkg00.xfbin#0": {
+    "en": "Third Tsuchikage\nOhnoki",
+    "ko": "3대 츠치카게\n오오노키",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2tmr00.xfbin#0": {
+    "en": "Kazekage's Aide\nTemari",
+    "ko": "카제카게의 측근\n테마리",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2tnd00.xfbin#0": {
+    "en": "Fifth Hokage\nTsunade",
+    "ko": "5대 호카게\n츠나데",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2trn00.xfbin#0": {
+    "en": "Danzo's Aide\nTorune",
+    "ko": "단조의 측근\n토루네",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2tyo00.xfbin#0": {
+    "en": "Member of 4th Company\nChoji Akimichi",
+    "ko": "제4부대 대원\n아키미치 쵸지",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2yke00.xfbin#0": {
+    "en": "Tailed Beast\nNine Tails",
+    "ko": "미수\n구미",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_2ymt00.xfbin#0": {
+    "en": "Wood Style User\nYamato",
+    "ko": "목둔 사용자\n야마토",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3dri00.xfbin#0": {
+    "en": "Raikage's Aide\nDarui",
+    "ko": "라이카게의 측근\n다루이",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3dri01.xfbin#0": {
+    "en": "First Company Leader\nDarui",
+    "ko": "제1부대 대장\n다루이",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3han00.xfbin#0": {
+    "en": "The Five-Tails' Jinchuriki\nHan",
+    "ko": "오미의 인주력\n한",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3hnz00.xfbin#0": {
+    "en": "Former Rain Leader\nHanzo",
+    "ko": "전 비 마을 수장\n한조",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3isb00.xfbin#0": {
+    "en": "Tailed Beast\nThree Tails",
+    "ko": "미수\n삼미",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3kko00.xfbin#0": {
+    "en": "Tailed Beast\nFive Tails",
+    "ko": "미수\n오미",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3mdr00.xfbin#0": {
+    "en": "The Legendary Uchiha Clan\nMadara Uchiha",
+    "ko": "전설의 우치하 일족\n우치하 마다라",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3mfn00.xfbin#0": {
+    "en": "Samurai Leader\nMifune",
+    "ko": "사무라이 대장\n미후네",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3mfn01.xfbin#0": {
+    "en": "Fifth Company Leader\nMifune",
+    "ko": "제5부대 대장\n미후네",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3mtt00.xfbin#0": {
+    "en": "Tailed Beast\nTwo Tails",
+    "ko": "미수\n이미",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3ngt00.xfbin#0": {
+    "en": "Akatsuki\nNagato",
+    "ko": "아카츠키\n나가토",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3nyg00.xfbin#0": {
+    "en": "The Two-Tails' Jinchuriki\nYugito Ni'i",
+    "ko": "이미의 인주력\n니이 유기토",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3rkg00.xfbin#0": {
+    "en": "Fourth Raikage\nAy",
+    "ko": "4대 라이카게\n에이",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3rus00.xfbin#0": {
+    "en": "The Four-Tails' Jinchuriki\nRoushi",
+    "ko": "사미의 인주력\n로시",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3sgk00.xfbin#0": {
+    "en": "Tailed Beast\nFour Tails",
+    "ko": "미수\n사미",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3skn00.xfbin#0": {
+    "en": "Tailed Beast\nSix Tails",
+    "ko": "미수\n육미",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3tmi00.xfbin#0": {
+    "en": "Tailed Beast\nSeven Tails",
+    "ko": "미수\n칠미",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3utk00.xfbin#0": {
+    "en": "The Six-Tails' Jinchuriki\nUtakata",
+    "ko": "육미의 인주력\n우타카타",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3who00.xfbin#0": {
+    "en": "The Seven-Tails' Jinchuriki\nFuu",
+    "ko": "칠미의 인주력\n후우",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_3ygr00.xfbin#0": {
+    "en": "The Three-Tails' Jinchuriki\nYagura",
+    "ko": "삼미의 인주력\n야구라",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bamy00.xfbin#0": {
+    "en": "Seven Ninja Swordsmen\nAmeyuri Ringo",
+    "ko": "닌자도 7인방\n링고 아메유리",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bfgk00.xfbin#0": {
+    "en": "Seven Ninja Swordsmen\nFuguki Suikazan",
+    "ko": "닌자도 7인방\n스이카잔 후구키",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bgdm00.xfbin#0": {
+    "en": "Huge Tailed Beast Sealing Statue\nGedo Statue",
+    "ko": "거대 미수 봉인상\n외도마상",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bgin00.xfbin#0": {
+    "en": "Heinous Criminal of Hidden Cloud\nGinkaku",
+    "ko": "구름 마을의 흉악범\n긴카쿠",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bhak00.xfbin#0": {
+    "en": "Child of the Cursed Yuki Clan\nHaku",
+    "ko": "저주받은 유키 일족의 아이\n하쿠",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bjin00.xfbin#0": {
+    "en": "Seven Ninja Swordsmen\nJinin Akebino",
+    "ko": "닌자도 7인방\n아케비노 지닌",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bjnp00.xfbin#0": {
+    "en": "Seven Ninja Swordsmen\nJinpachi Munashi",
+    "ko": "닌자도 7인방\n무나시 진파치",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bkin00.xfbin#0": {
+    "en": "Heinous Criminal of Hidden Cloud\nKinkaku",
+    "ko": "구름 마을의 흉악범\n킨카쿠",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bkkg00.xfbin#0": {
+    "en": "Previous Five Kage\nThe Fourth Kazekage",
+    "ko": "선대 5카게\n4대 카제카게",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bkmr00.xfbin#0": {
+    "en": "Seven Ninja Swordsmen\nKushimaru Kuri'arare",
+    "ko": "닌자도 7인방\n쿠리아라레 쿠시마루",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bmgt00.xfbin#0": {
+    "en": "Seven Ninja Swordsmen\nMangetsu Hozuki",
+    "ko": "닌자도 7인방\n호즈키 만게츠",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bmkg00.xfbin#0": {
+    "en": "Previous Five Kage\nThe Second Mizukage",
+    "ko": "선대 5카게\n2대 미즈카게",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bmuu00.xfbin#0": {
+    "en": "Previous Five Kage\nThe Second Tsuchikage",
+    "ko": "선대 5카게\n2대 츠치카게",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_brkg00.xfbin#0": {
+    "en": "Previous Five Kage\nThe Third Raikage",
+    "ko": "선대 5카게\n3대 라이카게",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_bzbz00.xfbin#0": {
+    "en": "Demon of the Hidden Mist\nZabuza Momochi",
+    "ko": "안개 마을의 귀인\n모모치 자부자",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_d00.xfbin#0": {
+    "en": "This is a story about a hero...",
+    "ko": "이것은 어느 영웅의 이야기…",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_d00.xfbin#1": {
+    "en": "A hero who saved the Hidden Leaf Village\nfrom an attack by a vicious beast...",
+    "ko": "흉포한 마수의 습격으로부터\n나뭇잎 마을을 구한 영웅…",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_d00.xfbin#2": {
+    "en": "Who truly risked his life defending the village...",
+    "ko": "목숨을 걸고 마을을 지켜낸…",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_d00.xfbin#3": {
+    "en": "A noble man with a burning will of fire...",
+    "ko": "뜨거운 불의 의지를 품은 고귀한 사나이…",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_d00.xfbin#4": {
+    "en": "A true story...that will never be forgotten.",
+    "ko": "결코 잊히지 않을… 진실의 이야기.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_gnm00.xfbin#0": {
+    "en": "Leaf Special Jonin\nGenma Shiranui",
+    "ko": "나뭇잎 마을 특별 상급 닌자\n시라누이 겐마",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_guk00.xfbin#0": {
+    "en": "Tailed Beast\nEight Tails",
+    "ko": "미수\n팔미",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_gztv00.xfbin#0": {
+    "en": "Akatsuki\nZetsu",
+    "ko": "아카츠키\n제츠",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#0": {
+    "en": "ORIGINAL STORY AND ART\nMasashi Kishimoto",
+    "ko": "원작\n키시모토 마사시",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#1": {
+    "en": "Naruto Uzumaki\nJunko Takeuchi\nMaile Flanagan",
+    "ko": "우즈마키 나루토\n타케우치 준코\n메일 플래너건",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#2": {
+    "en": "Sasuke Uchiha\nNoriaki Sugiyama\nYuri Lowenthal",
+    "ko": "우치하 사스케\n스기야마 노리아키\n유리 로웬탈",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#3": {
+    "en": "Sakura Haruno\nChie Nakamura\nKate Higgins",
+    "ko": "하루노 사쿠라\n나카무라 치에\n케이트 히긴스",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#4": {
+    "en": "Sai\nSatoshi Hino\nBen Diskin",
+    "ko": "사이\n히노 사토시\n벤 디스킨",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#5": {
+    "en": "Kakashi Hatake\nKazuhiko Inoue\nDave Wittenberg",
+    "ko": "하타케 카카시\n이노우에 카즈히코\n데이브 위텐버그",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#6": {
+    "en": "Yamato\nRikiya Koyama\nTroy Baker",
+    "ko": "야마토\n코야마 리키야\n트로이 베이커",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#7": {
+    "en": "Shikamaru Nara\nShowtaro Morikubo\nTom Gibis",
+    "ko": "나라 시카마루\n모리쿠보 쇼타로\n톰 기비스",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#8": {
+    "en": "Ino Yamanaka\nRyoka Yuzuki\nColleen O'Shaughnessey",
+    "ko": "야마나카 이노\n유즈키 료카\n콜린 오쇼너시",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#9": {
+    "en": "Choji Akimichi\nKentaro Ito\nRobbie Rist",
+    "ko": "아키미치 쵸지\n이토 켄타로\n로비 리스트",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#10": {
+    "en": "Rock Lee\nYoichi Masukawa\nBrian Donovan",
+    "ko": "록 리\n마스카와 요이치\n브라이언 도노반",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#11": {
+    "en": "Neji Hyuga\nKoichi Tochika\nSteve Staley",
+    "ko": "휴우가 네지\n토치카 코이치\n스티브 스테일리",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#12": {
+    "en": "Tenten\nYukari Tamura\nDanielle Judovits",
+    "ko": "텐텐\n타무라 유카리\n다니엘 주도비츠",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#13": {
+    "en": "Kiba Inuzuka\nKosuke Toriumi\nKyle Hebert",
+    "ko": "이누즈카 키바\n토리우미 코스케\n카일 허버트",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#14": {
+    "en": "Hinata Hyuga\nNana Mizuki\nStephanie Sheh",
+    "ko": "휴우가 히나타\n미즈키 나나\n스테파니 셰이",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#15": {
+    "en": "Shino Aburame\nShinji Kawada\nSteve Prince",
+    "ko": "아부라메 시노\n카와다 신지\n스티브 프린스",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#16": {
+    "en": "Madara Uchiha\nNaoya Uchida\nNeil Kaplan",
+    "ko": "우치하 마다라\n우치다 나오야\n닐 카플란",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#17": {
+    "en": "Nine Tails\nTessyo Genda\nPaul St. Peter",
+    "ko": "구미\n겐다 텟쇼\n폴 세인트 피터",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#18": {
+    "en": "The Third Hokage, Hiruzen Sarutobi\nHidekatsu Shibata\nSteve Kramer",
+    "ko": "3대 호카게 사루토비 히루젠\n시바타 히데카츠\n스티브 크레이머",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#19": {
+    "en": "The Fourth Hokage, Minato Namikaze\nToshiyuki Morikawa\nTony Oliver",
+    "ko": "4대 호카게 나미카제 미나토\n모리카와 토시유키\n토니 올리버",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#20": {
+    "en": "GAME DEVELOPED BY\nCyberConnect2 Co., Ltd.",
+    "ko": "개발\nCyberConnect2 Co., Ltd.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_op00.xfbin#21": {
+    "en": "Produced By\nNAMCO BANDAI Games Inc.",
+    "ko": "제작\nNAMCO BANDAI Games Inc.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm00.xfbin#0": {
+    "en": "He never hesitated despite the approaching threat...",
+    "ko": "다가오는 위협 앞에서도 결코 망설이지 않았다…",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm00.xfbin#1": {
+    "en": "He fought to the end...to protect what was precious to him...",
+    "ko": "소중한 것을 지키기 위해... 끝까지 싸웠지...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm00.xfbin#2": {
+    "en": "This... is the story of a hero...",
+    "ko": "이것은... 어느 영웅의 이야기...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm00.xfbin#3": {
+    "en": "The story of a hero I love.",
+    "ko": "내가 사랑한 영웅의 이야기.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#0": {
+    "en": "A hero",
+    "ko": "영웅은",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#1": {
+    "en": "Bears longing",
+    "ko": "염원을 짊어지고",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#2": {
+    "en": "Brings hope",
+    "ko": "희망을 가져온다",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#3": {
+    "en": "Even if you walk into the jaws of death",
+    "ko": "죽음의 문턱으로 걸어 들어가더라도",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#4": {
+    "en": "Even if you're faced with crisis",
+    "ko": "위기에 직면하더라도",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#5": {
+    "en": "Let your will burn ever brighter",
+    "ko": "의지를 더욱 뜨겁게 불태워",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#6": {
+    "en": "Fight for those who believe in you",
+    "ko": "자신을 믿는 이들을 위해 싸워라",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#7": {
+    "en": "That's what a hero is",
+    "ko": "그것이 바로 영웅이다",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#8": {
+    "en": "Even as days pass",
+    "ko": "세월이 흐르고",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#9": {
+    "en": "And the past is replaced by the future",
+    "ko": "과거가 미래로 바뀌어도",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#10": {
+    "en": "That name will remain, as solid as rock",
+    "ko": "그 이름은 바위처럼 굳건히 남아",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#11": {
+    "en": "Leaving its traces in the new age",
+    "ko": "새로운 시대에 자취를 남긴다",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#12": {
+    "en": "A name is once more inherited, in this world of chaos",
+    "ko": "혼돈의 세상에서 다시 한번 이어지는 이름",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#13": {
+    "en": "That's what a hero is",
+    "ko": "그것이 바로 영웅이다",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#14": {
+    "en": "A new wind, carved into history",
+    "ko": "역사에 새겨지는 새로운 바람",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm01.xfbin#15": {
+    "en": "Its name is...",
+    "ko": "그 이름은...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#0": {
+    "en": "Terror shakes the world...",
+    "ko": "공포가 세상을 뒤흔들고...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#1": {
+    "en": "Anxiety scorches the era...",
+    "ko": "불안이 시대를 불태운다...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#2": {
+    "en": "The sky will shudder...",
+    "ko": "하늘은 전율하고...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#3": {
+    "en": "Silence will fall...",
+    "ko": "침묵이 내려앉으며...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#4": {
+    "en": "And humanity will feel...",
+    "ko": "사람들은 깨닫게 되리라...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#5": {
+    "en": "That war is coming.",
+    "ko": "전쟁이 다가오고 있음을.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#6": {
+    "en": "To meet the approaching threat...",
+    "ko": "다가오는 위협에 맞서기 위해...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#7": {
+    "en": "The ninja will rise up.",
+    "ko": "닌자들이 일어선다.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#8": {
+    "en": "The era will fill...",
+    "ko": "시대는 가득 차리라...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#9": {
+    "en": "With bravery and evil...",
+    "ko": "용맹과 사악함으로...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#10": {
+    "en": "With hope and death.",
+    "ko": "희망과 죽음으로.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#11": {
+    "en": "It is time to battle...",
+    "ko": "전투의 때가 왔다...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm05.xfbin#12": {
+    "en": "It is time to begin war...",
+    "ko": "전쟁의 막이 오른다...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#0": {
+    "en": "Many people have fallen.",
+    "ko": "수많은 이들이 쓰러졌다.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#1": {
+    "en": "Many lights have gone out.",
+    "ko": "수많은 빛이 꺼져갔다.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#2": {
+    "en": "Pain has spread over the world.",
+    "ko": "고통이 온 세상에 퍼져나갔다.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#3": {
+    "en": "A dark will stains the heavens.",
+    "ko": "어두운 의지가 하늘을 물들인다.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#4": {
+    "en": "Just for now... Sleep there...",
+    "ko": "지금은 잠시... 그곳에서 잠들라...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#5": {
+    "en": "Take a rest, ninja.",
+    "ko": "편히 쉬어라, 닌자여.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#6": {
+    "en": "The sun will rise again.",
+    "ko": "태양은 다시 떠오른다.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#7": {
+    "en": "To illuminate the darkness...",
+    "ko": "어둠을 비추기 위해...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#8": {
+    "en": "When next you see the sun...",
+    "ko": "다음에 태양을 보게 될 때...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#9": {
+    "en": "He will be rushing to your side.",
+    "ko": "그가 너의 곁으로 달려오고 있으리라.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#10": {
+    "en": "The boy of the sun...",
+    "ko": "태양의 소년이...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm08.xfbin#11": {
+    "en": "Runs on the earth.",
+    "ko": "대지를 달린다.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm09.xfbin#0": {
+    "en": "Wind cuts through the sky.",
+    "ko": "바람이 하늘을 가른다.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm09.xfbin#1": {
+    "en": "He kicks the earth, and becomes a whirlwind.",
+    "ko": "대지를 박차고, 질풍이 되어 달린다.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm09.xfbin#2": {
+    "en": "The battle has come to its climax...",
+    "ko": "전투는 절정에 다다르고...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm09.xfbin#3": {
+    "en": "Breaking through times of chaos",
+    "ko": "혼돈의 시대를 뚫고 나아가는",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm09.xfbin#4": {
+    "en": "The one who lies beyond...",
+    "ko": "그 너머에 있는 자는...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#0": {
+    "en": "This is a story about a hero...",
+    "ko": "이것은 어느 영웅의 이야기...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#1": {
+    "en": "He never hesitated, despite the approaching threat...",
+    "ko": "다가오는 위협 앞에서도 결코 망설이지 않고...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#2": {
+    "en": "He fought to the end... To protect what was precious to him...",
+    "ko": "소중한 것을 지키기 위해... 끝까지 싸웠다...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#3": {
+    "en": "This... is the story of a hero...",
+    "ko": "이것은... 어느 영웅의 이야기...",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#4": {
+    "en": "The story of a hero I love.",
+    "ko": "내가 사랑한 영웅의 이야기.",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#5": {
+    "en": "A hero",
+    "ko": "영웅은",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#6": {
+    "en": "Carrier of longings",
+    "ko": "염원을 짊어지고",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#7": {
+    "en": "Bringer of hope",
+    "ko": "희망을 가져오는 자",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#8": {
+    "en": "Who walks in the face of death",
+    "ko": "죽음 앞에서도 당당히 걸어가며",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#9": {
+    "en": "Who stands strong in any circumstance",
+    "ko": "어떠한 상황에서도 흔들리지 않고",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#10": {
+    "en": "With a burning will that never fades",
+    "ko": "결코 사그라지지 않는 뜨거운 의지로",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#11": {
+    "en": "Who fights diligently for the ones he trusts",
+    "ko": "믿는 이들을 위해 온 힘을 다해 싸우는 자",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#12": {
+    "en": "This is a hero",
+    "ko": "이것이 바로 영웅이다",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#13": {
+    "en": "The days roll on",
+    "ko": "세월은 흘러가고",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#14": {
+    "en": "And the past shifts to future",
+    "ko": "과거는 미래로 바뀌어가지만",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#15": {
+    "en": "But his name lives on",
+    "ko": "그 이름은 영원히 살아 숨 쉬며",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#16": {
+    "en": "Leaving its mark in the new era",
+    "ko": "새로운 시대에 자취를 남긴다",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#17": {
+    "en": "In a world of confusion, his name surfaces once again",
+    "ko": "혼란의 세상 속에서 다시 한번 떠오르는 그 이름",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#18": {
+    "en": "This is a hero",
+    "ko": "이것이 바로 영웅이다",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#19": {
+    "en": "Who etches his mark in history",
+    "ko": "역사에 그 이름을 새기는 자",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#20": {
+    "en": "And his name is--",
+    "ko": "그리고 그의 이름은—",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_pm10.xfbin#21": {
+    "en": "Naruto Uzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "telop_centered_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_raob00.xfbin#0": {
+    "en": "Leaf Chunin\nAoba Yamashiro",
+    "ko": "나뭇잎 중급 닌자\n야마시로 아오바",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_rini00.xfbin#0": {
+    "en": "Yamanaka Clan\nInoichi Yamanaka",
+    "ko": "야마나카 일족\n야마나카 이노이치",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_rini01.xfbin#0": {
+    "en": "Intel Unit Leader\nInoichi Yamanaka",
+    "ko": "정보 부대 대장\n야마나카 이노이치",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_rkit00.xfbin#0": {
+    "en": "Main Battle Reg., 2nd Company Chief\nKitsuchi",
+    "ko": "전투 대연대 제2부대 대장\n키츠치",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_rksn00.xfbin#0": {
+    "en": "Naruto's Mother\nKushina Uzumaki",
+    "ko": "나루토의 어머니\n우즈마키 쿠시나",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_rmbi00.xfbin#0": {
+    "en": "Raikage's Secretary\nMabui",
+    "ko": "라이카게의 비서\n마부이",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_rskk0.xfbin#0": {
+    "en": "Leaf Jonin Team Leader\nShikaku Nara",
+    "ko": "나뭇잎 상급 닌자 반장\n나라 시카쿠",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_rskk00.xfbin#0": {
+    "en": "Nara Clan\nShikaku Nara",
+    "ko": "나라 일족\n나라 시카쿠",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_rskk02.xfbin#0": {
+    "en": "Strategy Staff Officer\nShikaku Nara",
+    "ko": "전략 참모\n나라 시카쿠",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/telop/eng/telop_rtyz00.xfbin#0": {
+    "en": "Akimichi Clan\nChoza Akimichi",
+    "ko": "아키미치 일족\n아키미치 쵸자",
+    "style": "telop_serif",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1fir_l.xfbin#0": {
+    "en": "The First Hokage:\nHashirama Senju",
+    "ko": "초대 호카게\n센쥬 하시라마",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1gar_l.xfbin#0": {
+    "en": "Gaara\nof the Sand",
+    "ko": "모래의 가아라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1gax_l.xfbin#0": {
+    "en": "Gaara\nof the Sand",
+    "ko": "모래의 가아라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1hak_l.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1hav_l.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1hax_l.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1hkg_l.xfbin#0": {
+    "en": "The Third\nHokage",
+    "ko": "3대 호카게",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1hnt_l.xfbin#0": {
+    "en": "Hinata Hyuga",
+    "ko": "휴우가 히나타",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1kmm_l.xfbin#0": {
+    "en": "Kimimaro",
+    "ko": "키미마로",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1nej_l.xfbin#0": {
+    "en": "Neji Hyuga",
+    "ko": "휴우가 네지",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1nrt_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1roc_l.xfbin#0": {
+    "en": "Rock Lee",
+    "ko": "록 리",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1sec_l.xfbin#0": {
+    "en": "The Second Hokage:\nTobirama Senju",
+    "ko": "2대 호카게\n센쥬 토비라마",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1skr_l.xfbin#0": {
+    "en": "Sakura Haruno",
+    "ko": "하루노 사쿠라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1ssk_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1ssx_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1ssy_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_1zbz_l.xfbin#0": {
+    "en": "Zabuza\nMomochi",
+    "ko": "모모치 자부자",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2asm_l.xfbin#0": {
+    "en": "Asuma\nSarutobi",
+    "ko": "사루토비 아스마",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2cyb_l.xfbin#0": {
+    "en": "Chiyo",
+    "ko": "치요",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2ddr_l.xfbin#0": {
+    "en": "Deidara",
+    "ko": "데이다라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2dnz_l.xfbin#0": {
+    "en": "Danzo\nShimura",
+    "ko": "시무라 단조",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2fou_l.xfbin#0": {
+    "en": "Minato\nNamikaze",
+    "ko": "나미카제 미나토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2fox_l.xfbin#0": {
+    "en": "Minato\nNamikaze",
+    "ko": "나미카제 미나토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2gar_l.xfbin#0": {
+    "en": "Kazekage Gaara",
+    "ko": "카제카게 가아라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2gav_l.xfbin#0": {
+    "en": "Kazekage Gaara",
+    "ko": "카제카게 가아라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2guy_l.xfbin#0": {
+    "en": "Might Guy",
+    "ko": "마이트 가이",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2hdn_l.xfbin#0": {
+    "en": "Hidan",
+    "ko": "히단",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2hnt_l.xfbin#0": {
+    "en": "Hinata Hyuga",
+    "ko": "휴우가 히나타",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2ino_l.xfbin#0": {
+    "en": "Ino Yamanaka",
+    "ko": "야마나카 이노",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2itc_l.xfbin#0": {
+    "en": "Itachi Uchiha",
+    "ko": "우치하 이타치",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2itx_l.xfbin#0": {
+    "en": "Itachi Uchiha",
+    "ko": "우치하 이타치",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2jry_l.xfbin#0": {
+    "en": "Jiraiya",
+    "ko": "지라이야",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2jug_l.xfbin#0": {
+    "en": "Jugo",
+    "ko": "쥬고",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2kar_l.xfbin#0": {
+    "en": "Karin",
+    "ko": "카린",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2kbt_l.xfbin#0": {
+    "en": "Kabuto Yakushi",
+    "ko": "야쿠시 카부토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2kbx_l.xfbin#0": {
+    "en": "Kabuto Yakushi",
+    "ko": "야쿠시 카부토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2kib_l.xfbin#0": {
+    "en": "Kiba Inuzuka",
+    "ko": "이누즈카 키바",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2kks_l.xfbin#0": {
+    "en": "Kakashi Hatake",
+    "ko": "하타케 카카시",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2kkx_l.xfbin#0": {
+    "en": "Kakashi Hatake",
+    "ko": "하타케 카카시",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2klb_l.xfbin#0": {
+    "en": "Killer Bee",
+    "ko": "킬러 비",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2knk_l.xfbin#0": {
+    "en": "Kankuro",
+    "ko": "칸쿠로",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2knn_l.xfbin#0": {
+    "en": "Konan",
+    "ko": "코난",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2knv_l.xfbin#0": {
+    "en": "Kankuro",
+    "ko": "칸쿠로",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2ksm_l.xfbin#0": {
+    "en": "Kisame\nHoshigaki",
+    "ko": "호시가키 키사메",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2kzu_l.xfbin#0": {
+    "en": "Kakuzu",
+    "ko": "카쿠즈",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2mdr_l.xfbin#0": {
+    "en": "Masked Man",
+    "ko": "가면의 남자",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2mkg_l.xfbin#0": {
+    "en": "Mizukage:\nMei Terumi",
+    "ko": "미즈카게\n테루미 메이",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2nej_l.xfbin#0": {
+    "en": "Neji Hyuga",
+    "ko": "휴우가 네지",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2nrg_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2nrt_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2nrx_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2obt_l.xfbin#0": {
+    "en": "Obito Uchiha",
+    "ko": "우치하 오비토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2orc_l.xfbin#0": {
+    "en": "Orochimaru",
+    "ko": "오로치마루",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2pea_l.xfbin#0": {
+    "en": "Pain",
+    "ko": "페인",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2rkg_l.xfbin#0": {
+    "en": "Raikage: Ay",
+    "ko": "라이카게 에이",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2roc_l.xfbin#0": {
+    "en": "Rock Lee",
+    "ko": "록 리",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2sai_l.xfbin#0": {
+    "en": "Sai",
+    "ko": "사이",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2sco_l.xfbin#0": {
+    "en": "Sasori",
+    "ko": "사소리",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2sgt_l.xfbin#0": {
+    "en": "Suigetsu\nHozuki",
+    "ko": "호즈키 스이게츠",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2sik_l.xfbin#0": {
+    "en": "Shikamaru\nNara",
+    "ko": "나라 시카마루",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2sin_l.xfbin#0": {
+    "en": "Shino\nAburame",
+    "ko": "아부라메 시노",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2skr_l.xfbin#0": {
+    "en": "Sakura Haruno",
+    "ko": "하루노 사쿠라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2ssk_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2ssx_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2ssy_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2ssz_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2ten_l.xfbin#0": {
+    "en": "Tenten",
+    "ko": "텐텐",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2tkg_l.xfbin#0": {
+    "en": "Tsuchikage: Ohnoki",
+    "ko": "츠치카게 오오노키",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2tmr_l.xfbin#0": {
+    "en": "Temari",
+    "ko": "테마리",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2tmv_l.xfbin#0": {
+    "en": "Temari",
+    "ko": "테마리",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2tnd_l.xfbin#0": {
+    "en": "Tsunade",
+    "ko": "츠나데",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2tob_l.xfbin#0": {
+    "en": "Tobi",
+    "ko": "토비",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2tyo_l.xfbin#0": {
+    "en": "Choji Akimichi",
+    "ko": "아키미치 쵸지",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_2ymt_l.xfbin#0": {
+    "en": "Yamato",
+    "ko": "야마토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3asm_l.xfbin#0": {
+    "en": "Asuma\nSarutobi",
+    "ko": "사루토비 아스마",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3ddr_l.xfbin#0": {
+    "en": "Deidara",
+    "ko": "데이다라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3dri_l.xfbin#0": {
+    "en": "Darui",
+    "ko": "다루이",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3gar_l.xfbin#0": {
+    "en": "Kazekage Gaara",
+    "ko": "카제카게 가아라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3gav_l.xfbin#0": {
+    "en": "Kazekage Gaara",
+    "ko": "카제카게 가아라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3guy_l.xfbin#0": {
+    "en": "Might Guy",
+    "ko": "마이트 가이",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3hak_l.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3han_l.xfbin#0": {
+    "en": "Han",
+    "ko": "한",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3hav_l.xfbin#0": {
+    "en": "Han",
+    "ko": "한",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3hnt_l.xfbin#0": {
+    "en": "Hinata Hyuga",
+    "ko": "휴우가 히나타",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3hnz_l.xfbin#0": {
+    "en": "Hanzo",
+    "ko": "한조",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3ino_l.xfbin#0": {
+    "en": "Ino Yamanaka",
+    "ko": "야마나카 이노",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3itc_l.xfbin#0": {
+    "en": "Itachi Uchiha",
+    "ko": "우치하 이타치",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3kbt_l.xfbin#0": {
+    "en": "Kabuto Yakushi",
+    "ko": "야쿠시 카부토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3kib_l.xfbin#0": {
+    "en": "Kiba Inuzuka",
+    "ko": "이누즈카 키바",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3kks_l.xfbin#0": {
+    "en": "Kakashi Hatake",
+    "ko": "하타케 카카시",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3klb_l.xfbin#0": {
+    "en": "Killer Bee",
+    "ko": "킬러 비",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3knk_l.xfbin#0": {
+    "en": "Kankuro",
+    "ko": "칸쿠로",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3kzu_l.xfbin#0": {
+    "en": "Kakuzu",
+    "ko": "카쿠즈",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3mdr_l.xfbin#0": {
+    "en": "Madara\nUchiha",
+    "ko": "우치하 마다라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3mfn_l.xfbin#0": {
+    "en": "Mifune",
+    "ko": "미후네",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3nej_l.xfbin#0": {
+    "en": "Neji Hyuga",
+    "ko": "휴우가 네지",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3ngt_l.xfbin#0": {
+    "en": "Nagato",
+    "ko": "나가토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3nrt_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3nrz_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3nyg_l.xfbin#0": {
+    "en": "Yugito Nii",
+    "ko": "니이 유기토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3nyv_l.xfbin#0": {
+    "en": "Yugito Nii",
+    "ko": "니이 유기토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3rkg_l.xfbin#0": {
+    "en": "Raikage: Ay",
+    "ko": "라이카게 에이",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3roc_l.xfbin#0": {
+    "en": "Rock Lee",
+    "ko": "록 리",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3rus_l.xfbin#0": {
+    "en": "Roushi",
+    "ko": "로우시",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3ruv_l.xfbin#0": {
+    "en": "Roushi",
+    "ko": "로우시",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3sai_l.xfbin#0": {
+    "en": "Sai",
+    "ko": "사이",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3sik_l.xfbin#0": {
+    "en": "Shikamaru\nNara",
+    "ko": "나라 시카마루",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3sin_l.xfbin#0": {
+    "en": "Shino\nAburame",
+    "ko": "아부라메 시노",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3skr_l.xfbin#0": {
+    "en": "Sakura Haruno",
+    "ko": "하루노 사쿠라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3ssk_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3ten_l.xfbin#0": {
+    "en": "Tenten",
+    "ko": "텐텐",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3tmr_l.xfbin#0": {
+    "en": "Temari",
+    "ko": "테마리",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3tob_l.xfbin#0": {
+    "en": "Tobi",
+    "ko": "토비",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3tyo_l.xfbin#0": {
+    "en": "Choji Akimichi",
+    "ko": "아키미치 쵸지",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3utk_l.xfbin#0": {
+    "en": "Utakata",
+    "ko": "우타카타",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3utv_l.xfbin#0": {
+    "en": "Utakata",
+    "ko": "우타카타",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3who_l.xfbin#0": {
+    "en": "Fuu",
+    "ko": "후우",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3whv_l.xfbin#0": {
+    "en": "Fuu",
+    "ko": "후우",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3ygr_l.xfbin#0": {
+    "en": "Yagura",
+    "ko": "야구라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_3zbz_l.xfbin#0": {
+    "en": "Zabuza\nMomochi",
+    "ko": "모모치 자부자",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_a1nr_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_a1sk_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_a3nr_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_addr_l.xfbin#0": {
+    "en": "Deidara",
+    "ko": "데이다라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_aitc_l.xfbin#0": {
+    "en": "Itachi Uchiha",
+    "ko": "우치하 이타치",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_aksm_l.xfbin#0": {
+    "en": "Kisame\nHoshigaki",
+    "ko": "호시가키 키사메",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_amdr_l.xfbin#0": {
+    "en": "Madara\nUchiha",
+    "ko": "우치하 마다라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_anrg_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_anrt_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_aorc_l.xfbin#0": {
+    "en": "Orochimaru",
+    "ko": "오로치마루",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_assk_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_assz_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_atob_l.xfbin#0": {
+    "en": "Madara\nUchiha",
+    "ko": "우치하 마다라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_azbz_l.xfbin#0": {
+    "en": "Zabuza\nMomochi",
+    "ko": "모모치 자부자",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b3nx_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b4gy_l.xfbin#0": {
+    "en": "Might Guy",
+    "ko": "마이트 가이",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b4ks_l.xfbin#0": {
+    "en": "Kakashi Hatake",
+    "ko": "하타케 카카시",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b4rc_l.xfbin#0": {
+    "en": "Rock Lee",
+    "ko": "록 리",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b4sr_l.xfbin#0": {
+    "en": "Sakura Haruno",
+    "ko": "하루노 사쿠라",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b5ty_l.xfbin#0": {
+    "en": "Choji Akimichi",
+    "ko": "아키미치 쵸지",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b6tn_l.xfbin#0": {
+    "en": "Tsunade",
+    "ko": "츠나데",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b7kb_l.xfbin#0": {
+    "en": "Killer Bee",
+    "ko": "킬러 비",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b7kr_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b7ng_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_b7nq_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_bhak_l.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_bhkg_l.xfbin#0": {
+    "en": "The Third\nHokage",
+    "ko": "3대 호카게",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_bzbz_l.xfbin#0": {
+    "en": "Zabuza\nMomochi",
+    "ko": "모모치 자부자",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_gdri_l.xfbin#0": {
+    "en": "Darui",
+    "ko": "다루이",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_gnrn_l.xfbin#0": {
+    "en": "Naruto\nUzumaki",
+    "ko": "우즈마키 나루토",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_gssk_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/l_name/eng/name_gssz_l.xfbin#0": {
+    "en": "Sasuke\nUchiha",
+    "ko": "우치하 사스케",
+    "style": "name_l",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1fir_m.xfbin#0": {
+    "en": "The First Hokage",
+    "ko": "초대 호카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1gar_m.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1gax_m.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1hak_m.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1hav_m.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1hax_m.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1hkg_m.xfbin#0": {
+    "en": "The Third Hokage",
+    "ko": "3대 호카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1hnt_m.xfbin#0": {
+    "en": "Hinata",
+    "ko": "히나타",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1kmm_m.xfbin#0": {
+    "en": "Kimimaro",
+    "ko": "키미마로",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1nej_m.xfbin#0": {
+    "en": "Neji",
+    "ko": "네지",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1nrt_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1roc_m.xfbin#0": {
+    "en": "Lee",
+    "ko": "리",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1sec_m.xfbin#0": {
+    "en": "The Second Hokage",
+    "ko": "2대 호카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1skr_m.xfbin#0": {
+    "en": "Sakura",
+    "ko": "사쿠라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1ssk_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1ssx_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1ssy_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_1zbz_m.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2asm_m.xfbin#0": {
+    "en": "Asuma",
+    "ko": "아스마",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2cyb_m.xfbin#0": {
+    "en": "Chiyo",
+    "ko": "치요",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2ddr_m.xfbin#0": {
+    "en": "Deidara",
+    "ko": "데이다라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2dnz_m.xfbin#0": {
+    "en": "Danzo",
+    "ko": "단조",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2fou_m.xfbin#0": {
+    "en": "Minato",
+    "ko": "미나토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2fox_m.xfbin#0": {
+    "en": "Minato",
+    "ko": "미나토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2gar_m.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2gav_m.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2guy_m.xfbin#0": {
+    "en": "Guy",
+    "ko": "가이",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2hdn_m.xfbin#0": {
+    "en": "Hidan",
+    "ko": "히단",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2hnt_m.xfbin#0": {
+    "en": "Hinata",
+    "ko": "히나타",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2ino_m.xfbin#0": {
+    "en": "Ino",
+    "ko": "이노",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2itc_m.xfbin#0": {
+    "en": "Itachi",
+    "ko": "이타치",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2itx_m.xfbin#0": {
+    "en": "Itachi",
+    "ko": "이타치",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2jry_m.xfbin#0": {
+    "en": "Jiraiya",
+    "ko": "지라이야",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2jug_m.xfbin#0": {
+    "en": "Jugo",
+    "ko": "쥬고",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2kar_m.xfbin#0": {
+    "en": "Karin",
+    "ko": "카린",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2kbt_m.xfbin#0": {
+    "en": "Kabuto",
+    "ko": "카부토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2kbx_m.xfbin#0": {
+    "en": "Kabuto",
+    "ko": "카부토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2kib_m.xfbin#0": {
+    "en": "Kiba",
+    "ko": "키바",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2kks_m.xfbin#0": {
+    "en": "Kakashi",
+    "ko": "카카시",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2kkx_m.xfbin#0": {
+    "en": "Kakashi",
+    "ko": "카카시",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2klb_m.xfbin#0": {
+    "en": "Killer Bee",
+    "ko": "킬러 비",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2knk_m.xfbin#0": {
+    "en": "Kankuro",
+    "ko": "칸쿠로",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2knn_m.xfbin#0": {
+    "en": "Konan",
+    "ko": "코난",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2knv_m.xfbin#0": {
+    "en": "Kankuro",
+    "ko": "칸쿠로",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2ksm_m.xfbin#0": {
+    "en": "Kisame",
+    "ko": "키사메",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2kzu_m.xfbin#0": {
+    "en": "Kakuzu",
+    "ko": "카쿠즈",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2mdr_m.xfbin#0": {
+    "en": "Masked Man",
+    "ko": "가면의 남자",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2mkg_m.xfbin#0": {
+    "en": "Mizukage",
+    "ko": "미즈카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2nej_m.xfbin#0": {
+    "en": "Neji",
+    "ko": "네지",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2nrg_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2nrt_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2nrx_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2obt_m.xfbin#0": {
+    "en": "Obito",
+    "ko": "오비토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2orc_m.xfbin#0": {
+    "en": "Orochimaru",
+    "ko": "오로치마루",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2pea_m.xfbin#0": {
+    "en": "Pain",
+    "ko": "페인",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2rkg_m.xfbin#0": {
+    "en": "Raikage",
+    "ko": "라이카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2roc_m.xfbin#0": {
+    "en": "Lee",
+    "ko": "리",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2sai_m.xfbin#0": {
+    "en": "Sai",
+    "ko": "사이",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2sco_m.xfbin#0": {
+    "en": "Sasori",
+    "ko": "사소리",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2sgt_m.xfbin#0": {
+    "en": "Suigetsu",
+    "ko": "스이게츠",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2sik_m.xfbin#0": {
+    "en": "Shikamaru",
+    "ko": "시카마루",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2sin_m.xfbin#0": {
+    "en": "Shino",
+    "ko": "시노",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2skr_m.xfbin#0": {
+    "en": "Sakura",
+    "ko": "사쿠라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2ssk_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2ssx_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2ssy_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2ssz_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2ten_m.xfbin#0": {
+    "en": "Tenten",
+    "ko": "텐텐",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2tkg_m.xfbin#0": {
+    "en": "Tsuchikage",
+    "ko": "츠치카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2tmr_m.xfbin#0": {
+    "en": "Temari",
+    "ko": "테마리",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2tmv_m.xfbin#0": {
+    "en": "Temari",
+    "ko": "테마리",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2tnd_m.xfbin#0": {
+    "en": "Tsunade",
+    "ko": "츠나데",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2tob_m.xfbin#0": {
+    "en": "Tobi",
+    "ko": "토비",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2tyo_m.xfbin#0": {
+    "en": "Choji",
+    "ko": "쵸지",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2xxx_m.xfbin#0": {
+    "en": "???",
+    "ko": "???",
+    "style": "name_m",
+    "skip": true
+  },
+  "data/ui/name/m_name/eng/name_2yke_m.xfbin#0": {
+    "en": "Nine Tails",
+    "ko": "구미",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_2ymt_m.xfbin#0": {
+    "en": "Yamato",
+    "ko": "야마토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3asm_m.xfbin#0": {
+    "en": "Asuma",
+    "ko": "아스마",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3ddr_m.xfbin#0": {
+    "en": "Deidara",
+    "ko": "데이다라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3dri_m.xfbin#0": {
+    "en": "Darui",
+    "ko": "다루이",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3gar_m.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3guy_m.xfbin#0": {
+    "en": "Guy",
+    "ko": "가이",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3hak_m.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3han_m.xfbin#0": {
+    "en": "Han",
+    "ko": "한",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3hav_m.xfbin#0": {
+    "en": "Han",
+    "ko": "한",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3hnt_m.xfbin#0": {
+    "en": "Hinata",
+    "ko": "히나타",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3hnz_m.xfbin#0": {
+    "en": "Hanzo",
+    "ko": "한조",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3ino_m.xfbin#0": {
+    "en": "Ino",
+    "ko": "이노",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3itc_m.xfbin#0": {
+    "en": "Itachi",
+    "ko": "이타치",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3kbt_m.xfbin#0": {
+    "en": "Kabuto",
+    "ko": "카부토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3kib_m.xfbin#0": {
+    "en": "Kiba",
+    "ko": "키바",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3kks_m.xfbin#0": {
+    "en": "Kakashi",
+    "ko": "카카시",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3klb_m.xfbin#0": {
+    "en": "Killer Bee",
+    "ko": "킬러 비",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3knk_m.xfbin#0": {
+    "en": "Kankuro",
+    "ko": "칸쿠로",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3kzu_m.xfbin#0": {
+    "en": "Kakuzu",
+    "ko": "카쿠즈",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3mdr_m.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3mdv_m.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3mfn_m.xfbin#0": {
+    "en": "Mifune",
+    "ko": "미후네",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3nej_m.xfbin#0": {
+    "en": "Neji",
+    "ko": "네지",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3ngt_m.xfbin#0": {
+    "en": "Nagato",
+    "ko": "나가토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3nrt_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3nrz_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3nyg_m.xfbin#0": {
+    "en": "Yugito",
+    "ko": "유기토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3nyv_m.xfbin#0": {
+    "en": "Yugito",
+    "ko": "유기토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3rkg_m.xfbin#0": {
+    "en": "Raikage",
+    "ko": "라이카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3roc_m.xfbin#0": {
+    "en": "Lee",
+    "ko": "리",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3rus_m.xfbin#0": {
+    "en": "Roushi",
+    "ko": "로시",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3ruv_m.xfbin#0": {
+    "en": "Roushi",
+    "ko": "로시",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3sai_m.xfbin#0": {
+    "en": "Sai",
+    "ko": "사이",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3sik_m.xfbin#0": {
+    "en": "Shikamaru",
+    "ko": "시카마루",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3sin_m.xfbin#0": {
+    "en": "Shino",
+    "ko": "시노",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3skr_m.xfbin#0": {
+    "en": "Sakura",
+    "ko": "사쿠라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3ssk_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3ten_m.xfbin#0": {
+    "en": "Tenten",
+    "ko": "텐텐",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3tmr_m.xfbin#0": {
+    "en": "Temari",
+    "ko": "테마리",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3tob_m.xfbin#0": {
+    "en": "Tobi",
+    "ko": "토비",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3tyo_m.xfbin#0": {
+    "en": "Choji",
+    "ko": "쵸지",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3utk_m.xfbin#0": {
+    "en": "Utakata",
+    "ko": "우타카타",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3utv_m.xfbin#0": {
+    "en": "Utakata",
+    "ko": "우타카타",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3who_m.xfbin#0": {
+    "en": "Fuu",
+    "ko": "후우",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3whv_m.xfbin#0": {
+    "en": "Fuu",
+    "ko": "후우",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3ygr_m.xfbin#0": {
+    "en": "Yagura",
+    "ko": "야구라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3ygv_m.xfbin#0": {
+    "en": "Yagura",
+    "ko": "야구라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_3zbz_m.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_a1nr_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_a1sk_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_a3nr_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_addr_m.xfbin#0": {
+    "en": "Deidara",
+    "ko": "데이다라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_aitc_m.xfbin#0": {
+    "en": "Itachi",
+    "ko": "이타치",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_aksm_m.xfbin#0": {
+    "en": "Kisame",
+    "ko": "키사메",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_amdr_m.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_anrg_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_anrt_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_aorc_m.xfbin#0": {
+    "en": "Orochimaru",
+    "ko": "오로치마루",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_assk_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_assz_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_atob_m.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_azbz_m.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b3nx_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b4gy_m.xfbin#0": {
+    "en": "Guy",
+    "ko": "가이",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b4ks_m.xfbin#0": {
+    "en": "Kakashi",
+    "ko": "카카시",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b4rc_m.xfbin#0": {
+    "en": "Lee",
+    "ko": "리",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b4sr_m.xfbin#0": {
+    "en": "Sakura",
+    "ko": "사쿠라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b4zz_m.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b5gd_m.xfbin#0": {
+    "en": "Gedo Statue",
+    "ko": "외도마상",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b5ty_m.xfbin#0": {
+    "en": "Choji",
+    "ko": "쵸지",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b6md_m.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b6tn_m.xfbin#0": {
+    "en": "Tsunade",
+    "ko": "츠나데",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7hb_m.xfbin#0": {
+    "en": "Han",
+    "ko": "한",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7hz_m.xfbin#0": {
+    "en": "Han",
+    "ko": "한",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7kb_m.xfbin#0": {
+    "en": "Killer Bee",
+    "ko": "킬러 비",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7kr_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7nb_m.xfbin#0": {
+    "en": "Yugito",
+    "ko": "유기토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7ng_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7nq_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7nz_m.xfbin#0": {
+    "en": "Yugito",
+    "ko": "유기토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7rb_m.xfbin#0": {
+    "en": "Roushi",
+    "ko": "로시",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7rz_m.xfbin#0": {
+    "en": "Roushi",
+    "ko": "로시",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7tb_m.xfbin#0": {
+    "en": "Tobi",
+    "ko": "토비",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7ub_m.xfbin#0": {
+    "en": "Utakata",
+    "ko": "우타카타",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7uz_m.xfbin#0": {
+    "en": "Utakata",
+    "ko": "우타카타",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7wb_m.xfbin#0": {
+    "en": "Fuu",
+    "ko": "후우",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7wz_m.xfbin#0": {
+    "en": "Fuu",
+    "ko": "후우",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7yb_m.xfbin#0": {
+    "en": "Yagura",
+    "ko": "야구라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_b7yz_m.xfbin#0": {
+    "en": "Yagura",
+    "ko": "야구라",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_bamy_m.xfbin#0": {
+    "en": "Ameyuri Ringo",
+    "ko": "링고 아메유리",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_bfgk_m.xfbin#0": {
+    "en": "Fuguki Suikazan",
+    "ko": "스이카잔 후구키",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_bhak_m.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_bhkg_m.xfbin#0": {
+    "en": "The Third Hokage",
+    "ko": "3대 호카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_bjin_m.xfbin#0": {
+    "en": "Jinin Akebino",
+    "ko": "아케비노 지닌",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_bjnp_m.xfbin#0": {
+    "en": "Jinpachi Munashi",
+    "ko": "무나시 진파치",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_bkmr_m.xfbin#0": {
+    "en": "Kushimaru Kuriarare",
+    "ko": "쿠리아라레 쿠시마루",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_bmgt_m.xfbin#0": {
+    "en": "Mangetsu Hozuki",
+    "ko": "호즈키 만게츠",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_bzbz_m.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dddk_m.xfbin#0": {
+    "en": "Deidara\n(with Hat)",
+    "ko": "데이다라\n(삿갓)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_ddnk_m.xfbin#0": {
+    "en": "Danzo\n(with Hat)",
+    "ko": "단조\n(삿갓)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_deff00_m.xfbin#0": {
+    "en": "Select Preset",
+    "ko": "프리셋 선택",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dgak_m.xfbin#0": {
+    "en": "Gaara\n(with Hat)",
+    "ko": "가아라\n(삿갓)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dhne_m.xfbin#0": {
+    "en": "Hinata\n(ROAD TO NINJA)",
+    "ko": "히나타\n(로드 투 닌자)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dhng_m.xfbin#0": {
+    "en": "Hinata\n(School)",
+    "ko": "히나타\n(학생)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dhnm_m.xfbin#0": {
+    "en": "Hinata\n(Swimsuit)",
+    "ko": "히나타\n(수영복)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_ding_m.xfbin#0": {
+    "en": "Ino\n(School)",
+    "ko": "이노\n(학생)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dinm_m.xfbin#0": {
+    "en": "Ino\n(Swimsuit)",
+    "ko": "이노\n(수영복)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dita_m.xfbin#0": {
+    "en": "Itachi\n(Anbu)",
+    "ko": "이타치\n(암부)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_ditk_m.xfbin#0": {
+    "en": "Itachi\n(with Hat)",
+    "ko": "이타치\n(삿갓)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_djrs_m.xfbin#0": {
+    "en": "Jiraiya\n(Sannin Era)",
+    "ko": "지라이야\n(삼닌 시절)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dkka_m.xfbin#0": {
+    "en": "Kakashi\n(Anbu)",
+    "ko": "카카시\n(암부)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dkkg_m.xfbin#0": {
+    "en": "Kakashi\n(School)",
+    "ko": "카카시\n(학생)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dksk_m.xfbin#0": {
+    "en": "Kisame\n(with Hat)",
+    "ko": "키사메\n(삿갓)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dmdr_m.xfbin#0": {
+    "en": "Madara\n(Before Death)",
+    "ko": "마다라\n(사망 직전)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dmkk_m.xfbin#0": {
+    "en": "Mizukage\n(with Hat)",
+    "ko": "미즈카게\n(삿갓)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dnrc_m.xfbin#0": {
+    "en": "Naruto\n(Cowboy)",
+    "ko": "나루토\n(카우보이)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dnrd_m.xfbin#0": {
+    "en": "Naruto\n(Goku)",
+    "ko": "나루토\n(손오공)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dnrg_m.xfbin#0": {
+    "en": "Naruto\n(School)",
+    "ko": "나루토\n(학생)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dnri_m.xfbin#0": {
+    "en": "Naruto\n(Gondolier)",
+    "ko": "나루토\n(곤돌라 사공)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dnrk_m.xfbin#0": {
+    "en": "Naruto\n(Armor)",
+    "ko": "나루토\n(갑옷)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dnrl_m.xfbin#0": {
+    "en": "Naruto\n(Lederhosen)",
+    "ko": "나루토\n(레더호젠)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dnrm_m.xfbin#0": {
+    "en": "Naruto\n(Matador)",
+    "ko": "나루토\n(투우사)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dnrp_m.xfbin#0": {
+    "en": "Naruto\n(Pirate)",
+    "ko": "나루토\n(해적)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dnrr_m.xfbin#0": {
+    "en": "Naruto\n(Kimono)",
+    "ko": "나루토\n(기모노)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dors_m.xfbin#0": {
+    "en": "Orochimaru\n(Sannin Era)",
+    "ko": "오로치마루\n(삼닌 시절)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dpea_m.xfbin#0": {
+    "en": "Pain\n(Torn Clothes)",
+    "ko": "페인\n(찢어진 옷)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_drkk_m.xfbin#0": {
+    "en": "Raikage\n(with Hat)",
+    "ko": "라이카게\n(삿갓)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dskg_m.xfbin#0": {
+    "en": "Sakura\n(School)",
+    "ko": "사쿠라\n(학생)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dskk_m.xfbin#0": {
+    "en": "Sakura\n(Hello Kitty)",
+    "ko": "사쿠라\n(헬로키티)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dskm_m.xfbin#0": {
+    "en": "Sakura\n(Swimsuit)",
+    "ko": "사쿠라\n(수영복)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dsse_m.xfbin#0": {
+    "en": "Sasuke\n(ROAD TO NINJA)",
+    "ko": "사스케\n(로드 투 닌자)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dssg_m.xfbin#0": {
+    "en": "Sasuke\n(School)",
+    "ko": "사스케\n(학생)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dssn_m.xfbin#0": {
+    "en": "Sasuke\n(Napoleon)",
+    "ko": "사스케\n(나폴레옹)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dssr_m.xfbin#0": {
+    "en": "Sasuke\n(Kimono)",
+    "ko": "사스케\n(기모노)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dtkk_m.xfbin#0": {
+    "en": "Tsuchikage\n(with Hat)",
+    "ko": "츠치카게\n(삿갓)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dtmm_m.xfbin#0": {
+    "en": "Temari\n(Swimsuit)",
+    "ko": "테마리\n(수영복)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dtnm_m.xfbin#0": {
+    "en": "Tsunade\n(Swimsuit)",
+    "ko": "츠나데\n(수영복)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dtns_m.xfbin#0": {
+    "en": "Tsunade\n(Sannin Era)",
+    "ko": "츠나데\n(삼닌 시절)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_dyma_m.xfbin#0": {
+    "en": "Yamato\n(Anbu)",
+    "ko": "야마토\n(암부)",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_ekkg_m.xfbin#0": {
+    "en": "The Fourth Kazekage",
+    "ko": "4대 카제카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_emkg_m.xfbin#0": {
+    "en": "2nd Mizukage",
+    "ko": "2대 미즈카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_emuu_m.xfbin#0": {
+    "en": "2nd Tsuchikage",
+    "ko": "2대 츠치카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_erkg_m.xfbin#0": {
+    "en": "The Third Raikage",
+    "ko": "3대 라이카게",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_gdri_m.xfbin#0": {
+    "en": "Darui",
+    "ko": "다루이",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_ggin_m.xfbin#0": {
+    "en": "Ginkaku",
+    "ko": "긴카쿠",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_gkin_m.xfbin#0": {
+    "en": "Kinkaku",
+    "ko": "킨카쿠",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_gnrn_m.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_gssk_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_gssz_m.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/m_name/eng/name_rdnr_m.xfbin#0": {
+    "en": "Dark Naruto",
+    "ko": "다크 나루토",
+    "style": "name_m",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_bgob_b.xfbin#0": {
+    "en": "Five Tails",
+    "ko": "오미",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_bnan_b.xfbin#0": {
+    "en": "Seven Tails",
+    "ko": "칠미",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_bnib_b.xfbin#0": {
+    "en": "Two Tails",
+    "ko": "이미",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_brok_b.xfbin#0": {
+    "en": "Six Tails",
+    "ko": "육미",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_bsan_b.xfbin#0": {
+    "en": "Three Tails",
+    "ko": "삼미",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_byon_b.xfbin#0": {
+    "en": "Four Tails",
+    "ko": "사미",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_gkzu_b.xfbin#0": {
+    "en": "Kakuzu",
+    "ko": "카쿠즈",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b8it_s.xfbin#0": {
+    "en": "Itachi",
+    "ko": "이타치",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_rksn_s.xfbin#0": {
+    "en": "Kushina",
+    "ko": "쿠시나",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_rskk_s.xfbin#0": {
+    "en": "Shikaku",
+    "ko": "시카쿠",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_1ssk_b.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_1zbz_b.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_2gav_b.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_2mdr_b.xfbin#0": {
+    "en": "Masked Man",
+    "ko": "가면의 남자",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_2mkg_b.xfbin#0": {
+    "en": "Mizukage",
+    "ko": "미즈카게",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_2ssk_b.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_2ssz_b.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_2yke_b.xfbin#0": {
+    "en": "Nine Tails",
+    "ko": "구미",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_3asm_b.xfbin#0": {
+    "en": "Asuma",
+    "ko": "아스마",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_3kbt_b.xfbin#0": {
+    "en": "Kabuto",
+    "ko": "카부토",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_3mdr_b.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_3rkg_b.xfbin#0": {
+    "en": "Raikage",
+    "ko": "라이카게",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_3tob_b.xfbin#0": {
+    "en": "Tobi",
+    "ko": "토비",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b4zz_b.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b5gd_b.xfbin#0": {
+    "en": "Gedo Statue",
+    "ko": "외도마상",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b6md_b.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7hb_b.xfbin#0": {
+    "en": "Han",
+    "ko": "한",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7hz_b.xfbin#0": {
+    "en": "Han",
+    "ko": "한",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7nb_b.xfbin#0": {
+    "en": "Yugito",
+    "ko": "유기토",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7nz_b.xfbin#0": {
+    "en": "Yugito",
+    "ko": "유기토",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7rb_b.xfbin#0": {
+    "en": "Roushi",
+    "ko": "로시",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7rz_b.xfbin#0": {
+    "en": "Roushi",
+    "ko": "로시",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7tb_b.xfbin#0": {
+    "en": "Tobi",
+    "ko": "토비",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7ub_b.xfbin#0": {
+    "en": "Utakata",
+    "ko": "우타카타",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7uz_b.xfbin#0": {
+    "en": "Utakata",
+    "ko": "우타카타",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7wb_b.xfbin#0": {
+    "en": "Fuu",
+    "ko": "후우",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7wz_b.xfbin#0": {
+    "en": "Fuu",
+    "ko": "후우",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7yb_b.xfbin#0": {
+    "en": "Yagura",
+    "ko": "야구라",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_b7yz_b.xfbin#0": {
+    "en": "Yagura",
+    "ko": "야구라",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_bamy_b.xfbin#0": {
+    "en": "Ameyuri Ringo",
+    "ko": "링고 아메유리",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_bfgk_b.xfbin#0": {
+    "en": "Fuguki Suikazan",
+    "ko": "스이카잔 후구키",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_bjin_b.xfbin#0": {
+    "en": "Jinin Akebino",
+    "ko": "아케비노 지닌",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_bjnp_b.xfbin#0": {
+    "en": "Jinpachi Munashi",
+    "ko": "무나시 진파치",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_bkmr_b.xfbin#0": {
+    "en": "Kushimaru Kuriarare",
+    "ko": "쿠리아라레 쿠시마루",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_bmgt_b.xfbin#0": {
+    "en": "Mangetsu Hozuki",
+    "ko": "호즈키 만게츠",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_ggin_b.xfbin#0": {
+    "en": "Ginkaku",
+    "ko": "긴카쿠",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/b_name/eng/name_gkin_b.xfbin#0": {
+    "en": "Kinkaku",
+    "ko": "킨카쿠",
+    "style": "name_b",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1fir_s.xfbin#0": {
+    "en": "The First Hokage",
+    "ko": "초대 호카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1gar_s.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1gax_s.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1hak_s.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1hav_s.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1hax_s.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1hkg_s.xfbin#0": {
+    "en": "The Third Hokage",
+    "ko": "3대 호카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1hnt_s.xfbin#0": {
+    "en": "Hinata",
+    "ko": "히나타",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1kmm_s.xfbin#0": {
+    "en": "Kimimaro",
+    "ko": "키미마로",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1nej_s.xfbin#0": {
+    "en": "Neji",
+    "ko": "네지",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1nrt_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1roc_s.xfbin#0": {
+    "en": "Lee",
+    "ko": "리",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1sec_s.xfbin#0": {
+    "en": "The Second Hokage",
+    "ko": "2대 호카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1skr_s.xfbin#0": {
+    "en": "Sakura",
+    "ko": "사쿠라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1ssk_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1ssx_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1ssy_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_1zbz_s.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2asm_s.xfbin#0": {
+    "en": "Asuma",
+    "ko": "아스마",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2cyb_s.xfbin#0": {
+    "en": "Chiyo",
+    "ko": "치요",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2ddr_s.xfbin#0": {
+    "en": "Deidara",
+    "ko": "데이다라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2dnz_s.xfbin#0": {
+    "en": "Danzo",
+    "ko": "단조",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2fou_s.xfbin#0": {
+    "en": "Minato",
+    "ko": "미나토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2fox_s.xfbin#0": {
+    "en": "Minato",
+    "ko": "미나토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2gar_s.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2gav_s.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2guy_s.xfbin#0": {
+    "en": "Guy",
+    "ko": "가이",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2hdn_s.xfbin#0": {
+    "en": "Hidan",
+    "ko": "히단",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2hnt_s.xfbin#0": {
+    "en": "Hinata",
+    "ko": "히나타",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2ino_s.xfbin#0": {
+    "en": "Ino",
+    "ko": "이노",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2itc_s.xfbin#0": {
+    "en": "Itachi",
+    "ko": "이타치",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2itx_s.xfbin#0": {
+    "en": "Itachi",
+    "ko": "이타치",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2jry_s.xfbin#0": {
+    "en": "Jiraiya",
+    "ko": "지라이야",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2jug_s.xfbin#0": {
+    "en": "Jugo",
+    "ko": "쥬고",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2kar_s.xfbin#0": {
+    "en": "Karin",
+    "ko": "카린",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2kbt_s.xfbin#0": {
+    "en": "Kabuto",
+    "ko": "카부토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2kbx_s.xfbin#0": {
+    "en": "Kabuto",
+    "ko": "카부토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2kib_s.xfbin#0": {
+    "en": "Kiba",
+    "ko": "키바",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2kks_s.xfbin#0": {
+    "en": "Kakashi",
+    "ko": "카카시",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2kkx_s.xfbin#0": {
+    "en": "Kakashi",
+    "ko": "카카시",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2klb_s.xfbin#0": {
+    "en": "Killer Bee",
+    "ko": "킬러 비",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2knk_s.xfbin#0": {
+    "en": "Kankuro",
+    "ko": "칸쿠로",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2knn_s.xfbin#0": {
+    "en": "Konan",
+    "ko": "코난",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2knv_s.xfbin#0": {
+    "en": "Kankuro",
+    "ko": "칸쿠로",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2ksm_s.xfbin#0": {
+    "en": "Kisame",
+    "ko": "키사메",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2kzu_s.xfbin#0": {
+    "en": "Kakuzu",
+    "ko": "카쿠즈",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2mdr_s.xfbin#0": {
+    "en": "Masked Man",
+    "ko": "가면의 남자",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2mkg_s.xfbin#0": {
+    "en": "Mizukage",
+    "ko": "미즈카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2nej_s.xfbin#0": {
+    "en": "Neji",
+    "ko": "네지",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2nrg_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2nrt_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2nrx_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2obt_s.xfbin#0": {
+    "en": "Obito",
+    "ko": "오비토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2orc_s.xfbin#0": {
+    "en": "Orochimaru",
+    "ko": "오로치마루",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2pea_s.xfbin#0": {
+    "en": "Pain",
+    "ko": "페인",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2rkg_s.xfbin#0": {
+    "en": "Raikage",
+    "ko": "라이카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2roc_s.xfbin#0": {
+    "en": "Lee",
+    "ko": "리",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2sai_s.xfbin#0": {
+    "en": "Sai",
+    "ko": "사이",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2sco_s.xfbin#0": {
+    "en": "Sasori",
+    "ko": "사소리",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2sgt_s.xfbin#0": {
+    "en": "Suigetsu",
+    "ko": "스이게츠",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2sik_s.xfbin#0": {
+    "en": "Shikamaru",
+    "ko": "시카마루",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2sin_s.xfbin#0": {
+    "en": "Shino",
+    "ko": "시노",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2skr_s.xfbin#0": {
+    "en": "Sakura",
+    "ko": "사쿠라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2ssk_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2ssx_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2ssy_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2ssz_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2ten_s.xfbin#0": {
+    "en": "Tenten",
+    "ko": "텐텐",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2tkg_s.xfbin#0": {
+    "en": "Tsuchikage",
+    "ko": "츠치카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2tmr_s.xfbin#0": {
+    "en": "Temari",
+    "ko": "테마리",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2tmv_s.xfbin#0": {
+    "en": "Temari",
+    "ko": "테마리",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2tnd_s.xfbin#0": {
+    "en": "Tsunade",
+    "ko": "츠나데",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2tob_s.xfbin#0": {
+    "en": "Tobi",
+    "ko": "토비",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2tyo_s.xfbin#0": {
+    "en": "Choji",
+    "ko": "쵸지",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_2xxx_s.xfbin#0": {
+    "en": "???",
+    "ko": "???",
+    "style": "name_s",
+    "skip": true
+  },
+  "data/ui/name/s_name/eng/name_2ymt_s.xfbin#0": {
+    "en": "Yamato",
+    "ko": "야마토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3asm_s.xfbin#0": {
+    "en": "Asuma",
+    "ko": "아스마",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3ddr_s.xfbin#0": {
+    "en": "Deidara",
+    "ko": "데이다라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3dri_s.xfbin#0": {
+    "en": "Darui",
+    "ko": "다루이",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3gar_s.xfbin#0": {
+    "en": "Gaara",
+    "ko": "가아라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3guy_s.xfbin#0": {
+    "en": "Guy",
+    "ko": "가이",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3hak_s.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3han_s.xfbin#0": {
+    "en": "Han",
+    "ko": "한",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3hav_s.xfbin#0": {
+    "en": "Han",
+    "ko": "한",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3hnt_s.xfbin#0": {
+    "en": "Hinata",
+    "ko": "히나타",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3hnz_s.xfbin#0": {
+    "en": "Hanzo",
+    "ko": "한조",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3ino_s.xfbin#0": {
+    "en": "Ino",
+    "ko": "이노",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3itc_s.xfbin#0": {
+    "en": "Itachi",
+    "ko": "이타치",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3kbt_s.xfbin#0": {
+    "en": "Kabuto",
+    "ko": "카부토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3kib_s.xfbin#0": {
+    "en": "Kiba",
+    "ko": "키바",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3kks_s.xfbin#0": {
+    "en": "Kakashi",
+    "ko": "카카시",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3klb_s.xfbin#0": {
+    "en": "Killer Bee",
+    "ko": "킬러 비",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3knk_s.xfbin#0": {
+    "en": "Kankuro",
+    "ko": "칸쿠로",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3kzu_s.xfbin#0": {
+    "en": "Kakuzu",
+    "ko": "카쿠즈",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3mdr_s.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3mdv_s.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3mfn_s.xfbin#0": {
+    "en": "Mifune",
+    "ko": "미후네",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3nej_s.xfbin#0": {
+    "en": "Neji",
+    "ko": "네지",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3ngt_s.xfbin#0": {
+    "en": "Nagato",
+    "ko": "나가토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3nrt_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3nrz_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3nyg_s.xfbin#0": {
+    "en": "Yugito",
+    "ko": "유기토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3nyv_s.xfbin#0": {
+    "en": "Yugito",
+    "ko": "유기토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3rkg_s.xfbin#0": {
+    "en": "Raikage",
+    "ko": "라이카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3roc_s.xfbin#0": {
+    "en": "Lee",
+    "ko": "리",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3rus_s.xfbin#0": {
+    "en": "Roushi",
+    "ko": "로시",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3ruv_s.xfbin#0": {
+    "en": "Roushi",
+    "ko": "로시",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3sai_s.xfbin#0": {
+    "en": "Sai",
+    "ko": "사이",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3sik_s.xfbin#0": {
+    "en": "Shikamaru",
+    "ko": "시카마루",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3sin_s.xfbin#0": {
+    "en": "Shino",
+    "ko": "시노",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3skr_s.xfbin#0": {
+    "en": "Sakura",
+    "ko": "사쿠라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3ssk_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3ten_s.xfbin#0": {
+    "en": "Tenten",
+    "ko": "텐텐",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3tmr_s.xfbin#0": {
+    "en": "Temari",
+    "ko": "테마리",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3tob_s.xfbin#0": {
+    "en": "Tobi",
+    "ko": "토비",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3tyo_s.xfbin#0": {
+    "en": "Choji",
+    "ko": "쵸지",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3utk_s.xfbin#0": {
+    "en": "Utakata",
+    "ko": "우타카타",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3utv_s.xfbin#0": {
+    "en": "Utakata",
+    "ko": "우타카타",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3who_s.xfbin#0": {
+    "en": "Fuu",
+    "ko": "후우",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3whv_s.xfbin#0": {
+    "en": "Fuu",
+    "ko": "후우",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3ygr_s.xfbin#0": {
+    "en": "Yagura",
+    "ko": "야구라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3ygv_s.xfbin#0": {
+    "en": "Yagura",
+    "ko": "야구라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_3zbz_s.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_a1nr_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_a1sk_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_a3nr_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_addr_s.xfbin#0": {
+    "en": "Deidara",
+    "ko": "데이다라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_aitc_s.xfbin#0": {
+    "en": "Itachi",
+    "ko": "이타치",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_aksm_s.xfbin#0": {
+    "en": "Kisame",
+    "ko": "키사메",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_amdr_s.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_anrg_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_anrt_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_aorc_s.xfbin#0": {
+    "en": "Orochimaru",
+    "ko": "오로치마루",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_assk_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_assz_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_atob_s.xfbin#0": {
+    "en": "Madara",
+    "ko": "마다라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_azbz_s.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b3nx_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b4gy_s.xfbin#0": {
+    "en": "Guy",
+    "ko": "가이",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b4ks_s.xfbin#0": {
+    "en": "Kakashi",
+    "ko": "카카시",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b4rc_s.xfbin#0": {
+    "en": "Lee",
+    "ko": "리",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b4sr_s.xfbin#0": {
+    "en": "Sakura",
+    "ko": "사쿠라",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b5ty_s.xfbin#0": {
+    "en": "Choji",
+    "ko": "쵸지",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b6tn_s.xfbin#0": {
+    "en": "Tsunade",
+    "ko": "츠나데",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b7kr_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b7ng_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_b7nq_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_bhak_s.xfbin#0": {
+    "en": "Haku",
+    "ko": "하쿠",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_bhkg_s.xfbin#0": {
+    "en": "The Third Hokage",
+    "ko": "3대 호카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_bzbz_s.xfbin#0": {
+    "en": "Zabuza",
+    "ko": "자부자",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_ekkg_s.xfbin#0": {
+    "en": "The Fourth Kazekage",
+    "ko": "4대 카제카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_emkg_s.xfbin#0": {
+    "en": "2nd Mizukage",
+    "ko": "2대 미즈카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_emuu_s.xfbin#0": {
+    "en": "2nd Tsuchikage",
+    "ko": "2대 츠치카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_erkg_s.xfbin#0": {
+    "en": "The Third Raikage",
+    "ko": "3대 라이카게",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_gdri_s.xfbin#0": {
+    "en": "Darui",
+    "ko": "다루이",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_gnrn_s.xfbin#0": {
+    "en": "Naruto",
+    "ko": "나루토",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_gssk_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_gssz_s.xfbin#0": {
+    "en": "Sasuke",
+    "ko": "사스케",
+    "style": "name_s",
+    "skip": false
+  },
+  "data/ui/name/s_name/eng/name_rdnr_s.xfbin#0": {
+    "en": "Dark Naruto",
+    "ko": "다크 나루토",
+    "style": "name_s",
+    "skip": false
+  }
+}

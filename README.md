@@ -4,9 +4,10 @@ Steam판 **NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD**용 비공식
 스토리 대사, 메뉴, 튜토리얼, 술법·캐릭터·닌자 정보 카드, 미션·배틀 조건 등 게임 내 텍스트 약 2만 5천 문장을 한국어로 옮겼습니다.
 
 - 대상: 64비트 HD 버전 `dlc\NSUNS3.exe` (2013년판 32비트 `NS3FB.exe`용이 아님)
-- 고유 문자열 25,065개 번역 (Claude, Gemini 기계 번역 바탕) · 게임 태그(`color`, `icon`, `string` 등) 100% 보존
-- 폰트: 네이버 **나눔고딕 Bold** (SIL OFL 1.1) 기반 2048×2048 아틀라스, 완성형 2,350자 + 기호·영문 포함 2,575글리프
-- `.exe`와 `.cpk`는 수정하지 않음 → `dlc\data_win32\`에 파일 2개만 넣는 루즈 파일 방식, 지우면 바로 원상 복구
+- 텍스트: 고유 문자열 25,065개 번역 (Claude, Gemini 기계 번역 바탕) · 게임 태그(`color`, `icon`, `string` 등) 100% 보존
+- **UI 이미지 한글화 (v2.0.0)**: 타이틀·모드 선택·캐릭터 선택·배틀 연출·캐릭터 이름 584개·챕터 타이틀 26개·스토리 텔롭 110개·미션 선택 41개 등 **총 784개 `.xfbin` (967개 DXT5 텍스처)** 한글화
+- 폰트 (전부 SIL OFL 1.1): **나눔고딕 Bold** (공용 UI 아틀라스), **독도체** (붓글씨 로고·캐릭터 이름·챕터 타이틀), **연성체** (타이틀·배너·보스/중형 이름), **나눔명조 ExtraBold** (스토리 텔롭)
+- `.exe`와 `.cpk`는 수정하지 않음 → `dlc\data_win32\` 루즈 파일 방식, `uninstall.bat`으로 바로 원상 복구
 
 > 번역은 기계 번역(Claude, Gemini)을 바탕으로 했습니다. 어색한 문장이나 오역을 발견하면 [이슈](../../issues)로 알려 주세요.
 
@@ -62,6 +63,7 @@ NARUTO SHIPPUDEN Ultimate Ninja STORM 3 Full Burst\
 |---|---|
 | `dlc\data_win32\message\WIN64\eng\messageInfo.bin.xfbin` | 영어 메시지 테이블(엔트리 28,109개, 40바이트 구조)의 문자열을 한국어로 교체한 파일. 게임 태그와 줄바꿈 수는 원문 그대로 유지 |
 | `dlc\data_win32\ui\font\xfgame_cmn.fnt.xfbin` | 공용 UI 폰트를 NFH(UTF-16 글리프 표) + NTP3(DXT5 2048×2048 텍스처) 한글 아틀라스로 새로 만든 파일 |
+| `dlc\data_win32\ui\...\eng\*.xfbin` | 타이틀·메뉴·캐릭터 이름·챕터 타이틀·스토리 텔롭 등 784개 UI 이미지 `.xfbin`의 `NTP3` DXT5 텍스처 967개를 한국어 아트워크로 인플레이스 교체 (v2.0.0 릴리즈 ZIP 포함) |
 
 게임 엔진은 `dlc\data_win32\` 아래에 같은 경로의 파일이 있으면 `.cpk` 안의 원본 대신 그 파일을 읽습니다. 그래서 실행 파일이나 아카이브를 고치지 않고도 한글이 적용됩니다.
 
@@ -85,11 +87,14 @@ python tools/build_patch.py --orig-msg extracted/data/message/WIN64/eng/messageI
 patch/dlc/data_win32/   바로 적용 가능한 패치 파일 2개 (messageInfo.bin.xfbin, xfgame_cmn.fnt.xfbin)
 translations/
   ko_kr.json            고유 문자열 25,065개 영→한 번역 사전
+  ui_images_ko.json     UI 이미지 텍스처 967개 영→한 매핑 및 스타일 정의
 tools/
   cpk_extract.py        Storm 3 HD CPK 언패커 (CRI @UTF + xorshift128 + CRILAYLA)
   message_tool.py       messageInfo.bin.xfbin 추출·재빌드
   font_builder.py       xfgame_cmn.fnt.xfbin (NFH UTF-16 + NTP3 DXT5) 한글 폰트 생성
-  build_patch.py        번역 사전 기반 통합 빌드 + 무결성 검증
+  tex_tool.py           NTP3 DXT5 텍스처 디코더·인코더 및 XFBIN 인플레이스 교체
+  build_patch.py        텍스트·폰트 통합 빌드 + 무결성 검증
+  build_ui_images.py    784개 UI 이미지 `.xfbin` 일괄 한글화 빌드
 docs/glossary.md        번역 규칙·용어집
 images/                 README 스크린샷
 install.bat / uninstall.bat  Windows 원클릭 설치·제거
@@ -98,7 +103,11 @@ install.bat / uninstall.bat  Windows 원클릭 설치·제거
 ## 크레딧 · 라이선스
 
 - 도구 스크립트와 한국어 번역 데이터: MIT 라이선스 ([LICENSE](LICENSE))
-- 폰트: 네이버 나눔고딕 Bold — SIL Open Font License 1.1 ([LICENSE-FONT-OFL.txt](LICENSE-FONT-OFL.txt)). 이 패치에는 네이버에서 제공한 나눔글꼴이 적용되어 있습니다. 폰트 아틀라스는 단독으로 판매할 수 없으며, 수정본도 같은 OFL 1.1로만 배포할 수 있습니다.
+- 폰트 (전부 **SIL Open Font License 1.1**, [LICENSE-FONT-OFL.txt](LICENSE-FONT-OFL.txt)):
+  - 네이버 **나눔고딕 Bold** / **나눔명조 ExtraBold** (이 패치에는 네이버에서 제공한 나눔글꼴이 적용되어 있습니다.)
+  - 우아한형제들 **연성체** (`YeonSung`)
+  - **독도체** (`Dokdo`)
+  - 폰트 및 폰트 아틀라스는 단독으로 판매할 수 없으며, 수정본도 동일한 OFL 1.1로만 배포할 수 있습니다.
 - 번역: Claude, Gemini 기계 번역 + 용어집 기반 검수
 
 NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst는 BANDAI NAMCO Entertainment / CyberConnect2의 저작물이며, 원작 ©岸本斉史 スコット/集英社・テレビ東京・ぴえろ 입니다. 이 패치는 비공식 비영리 팬 패치이며 BANDAI NAMCO Entertainment와 관련이 없습니다.
