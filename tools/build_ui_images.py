@@ -130,6 +130,44 @@ def render_texture(orig_img: Image.Image, ko: str, style: str, rel_path: str, fo
         ).filter(ImageFilter.GaussianBlur(radius=5.0))
         return Image.alpha_composite(top, bot)
 
+    # Fix #1: load_text00.xfbin ("로딩 중") — original text lives strictly in top-left box (16, 7, 238, 106)
+    if rel_path.endswith("load_text00.xfbin"):
+        return render_grad_line(
+            w, h, " ".join(lines), f_brush, 62, (255, 255, 255), (240, 242, 248),
+            stroke_w=3, stroke_col=(12, 12, 18, 255),
+            center=(126, 56), max_w=204, max_h=78
+        )
+
+    # Fix #3: mdsel_text00.xfbin mode logos (#1/#2/#3 are 1536x768) — keep neatly scaled (~68%) inside (360..1176, 150..595)
+    if rel_path.endswith("mdsel_text00.xfbin") and w >= 1024:
+        if style == "brush_green":
+            c0_t, c0_b = (255, 255, 255), (90, 245, 45)
+            c1_t, c1_b = (150, 255, 90), (10, 200, 15)
+            gcol = (5, 25, 5, 160)
+        elif style == "brush_blue":
+            c0_t, c0_b = (255, 255, 255), (105, 165, 255)
+            c1_t, c1_b = (150, 200, 255), (30, 85, 235)
+            gcol = (5, 15, 45, 160)
+        elif style == "brush_orange_red":
+            c0_t, c0_b = (255, 240, 180), (255, 115, 15)
+            c1_t, c1_b = (255, 170, 40), (215, 30, 0)
+            gcol = (35, 10, 0, 160)
+        else:
+            c0_t, c0_b = (255, 255, 255), (235, 240, 248)
+            c1_t, c1_b = (255, 255, 255), (225, 230, 242)
+            gcol = (10, 10, 18, 170)
+        im = render_multiline(
+            w, h, lines, f_brush,
+            lambda ln, cy, bh, i, n: render_grad_line(
+                w, h, ln, f_brush, int(bh * 0.80),
+                c0_t if i == 0 else c1_t, c0_b if i == 0 else c1_b,
+                stroke_w=0, glow_w=max(4, bh // 36), glow_col=gcol, glow_rad=4.0,
+                center=(w // 2, cy), max_w=780, max_h=int(bh * 0.82)
+            ),
+            y_start=165, y_end=585
+        )
+        return im.rotate(6, resample=Image.BICUBIC, expand=False) if len(lines) >= 2 else im
+
     # 1. Character Names
     if style == "name_l":
         if len(lines) >= 2:
@@ -198,23 +236,35 @@ def render_texture(orig_img: Image.Image, ko: str, style: str, rel_path: str, fo
             )
         )
 
-    # 3. Story Telops
+    # 3. Story Telops (Fix #2: generous safe vertical gap around y=84..108 so reveal wipe never clips line 2 top!)
     if style == "telop_serif":
         out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
-        # Preserve top silver divider line if present in original
-        bar_h = min(26, h // 6)
+        bar_h = min(24, h // 7)
         out.paste(orig_img.crop((0, 0, w, bar_h)), (0, 0))
-        weights = [0.40, 0.60] if len(lines) == 2 else [1.0] * len(lines)
+        if len(lines) == 2 and h >= 160:
+            l1 = render_grad_line(
+                w, h, lines[0], f_myeongjo, 38, (255, 255, 255), (242, 242, 248),
+                stroke_w=0, glow_w=3, glow_col=(0, 0, 0, 230), glow_rad=3.0,
+                align="left", left_x=16, center=(w // 2, int(h * 0.30)),
+                max_w=int(w * 0.92), max_h=int(h * 0.23)
+            )
+            l2 = render_grad_line(
+                w, h, lines[1], f_myeongjo, 62, (255, 255, 255), (242, 242, 248),
+                stroke_w=0, glow_w=3, glow_col=(0, 0, 0, 230), glow_rad=3.0,
+                align="left", left_x=14, center=(w // 2, int(h * 0.76)),
+                max_w=int(w * 0.94), max_h=int(h * 0.33)
+            )
+            return Image.alpha_composite(Image.alpha_composite(out, l1), l2)
         txt = render_multiline(
             w, h, lines, f_myeongjo,
             lambda ln, cy, bh, i, n: render_grad_line(
-                w, h, ln, f_myeongjo, int(bh * 0.74), (255, 255, 255), (242, 242, 248),
+                w, h, ln, f_myeongjo, int(bh * 0.66), (255, 255, 255), (242, 242, 248),
                 stroke_w=0,
                 glow_w=max(2, bh // 24), glow_col=(0, 0, 0, 230), glow_rad=3.0,
                 align="left", left_x=14, center=(w // 2, cy),
-                max_w=int(w * 0.94), max_h=int(bh * 0.82)
+                max_w=int(w * 0.94), max_h=int(bh * 0.74)
             ),
-            y_start=bar_h, y_end=h - 4, weights=weights
+            y_start=bar_h + 6, y_end=h - 8
         )
         return Image.alpha_composite(out, txt)
 

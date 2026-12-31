@@ -5,8 +5,8 @@ Steam판 **NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD**용 비공식
 
 - 대상: 64비트 HD 버전 `dlc\NSUNS3.exe` (2013년판 32비트 `NS3FB.exe`용이 아님)
 - 텍스트: 고유 문자열 25,065개 번역 (Claude, Gemini 기계 번역 바탕) · 게임 태그(`color`, `icon`, `string` 등) 100% 보존
-- **UI 이미지 한글화 (v2.1.0)**: 타이틀·모드 선택·캐릭터 선택·배틀 연출·캐릭터 이름 584개·챕터 타이틀 26개·스토리 텔롭 110개·미션 선택 41개 등 **총 784개 `.xfbin` (967개 DXT5 텍스처)** 한글화
-- 폰트 (전부 상업적 무료·재배포 허용): **솔뫼 김대건체 Medium** (당진시, 붓글씨 로고·캐릭터 이름·챕터 타이틀), **나눔고딕 Bold** (SIL OFL 1.1, 공용 UI 아틀라스), **연성체** (SIL OFL 1.1, 타이틀·배너·보스/중형 이름), **나눔명조 ExtraBold** (SIL OFL 1.1, 스토리 텔롭)
+- **UI 이미지 한글화 (v2.2.0)**: 타이틀·모드 선택·캐릭터 선택·프리 배틀·영웅/호걸 선택·배틀 연출·상점·컬렉션·온라인·토너먼트·캐릭터 이름 584개·챕터 타이틀 26개·스토리 텔롭 110개·미션 선택 41개 등 **총 784개 `.xfbin` (986개 DXT5 텍스처)** 한글화
+- 폰트 (전부 상업적 무료·재배포 허용): **솔뫼 김대건체 Medium** (당진시, 붓글씨 로고·캐릭터 이름·챕터 타이틀), **독도체** (SIL OFL 1.1, 프리 배틀/영웅·호걸/배틀·상점·온라인 메뉴), **나눔고딕 Bold** (SIL OFL 1.1, 공용 UI 아틀라스), **연성체** (SIL OFL 1.1, 타이틀·배너·보스/중형 이름), **나눔명조 ExtraBold** (SIL OFL 1.1, 스토리 텔롭)
 - `.exe`와 `.cpk`는 수정하지 않음 → `dlc\data_win32\` 루즈 파일 방식, `uninstall.bat`으로 바로 원상 복구
 
 > 번역은 기계 번역(Claude, Gemini)을 바탕으로 했습니다. 어색한 문장이나 오역을 발견하면 [이슈](../../issues)로 알려 주세요.
@@ -94,7 +94,8 @@ tools/
   font_builder.py       xfgame_cmn.fnt.xfbin (NFH UTF-16 + NTP3 DXT5) 한글 폰트 생성
   tex_tool.py           NTP3 DXT5 텍스처 디코더·인코더 및 XFBIN 인플레이스 교체
   build_patch.py        텍스트·폰트 통합 빌드 + 무결성 검증
-  build_ui_images.py    784개 UI 이미지 `.xfbin` 일괄 한글화 빌드
+  build_ui_images.py       784개 UI 이미지 `.xfbin` 일괄 한글화 빌드
+  build_multisprite_ui.py  프리 배틀·영웅/호걸·배틀·상점·컬렉션 등 멀티-스프라이트 19종 독도체 빌드
 docs/glossary.md        번역 규칙·용어집
 images/                 README 스크린샷
 install.bat / uninstall.bat  Windows 원클릭 설치·제거
@@ -106,7 +107,7 @@ install.bat / uninstall.bat  Windows 원클릭 설치·제거
 - 폰트:
   - **솔뫼 김대건체 Medium** (당진시 · 한국콘텐츠진흥원 · 충남정보문화산업진흥원 배포 — 영리·비영리 자유 사용 및 변형 허용, 폰트 파일 유상 판매 금지)
   - 네이버 **나눔고딕 Bold** / **나눔명조 ExtraBold** (SIL OFL 1.1, [LICENSE-FONT-OFL.txt](LICENSE-FONT-OFL.txt) — 이 패치에는 네이버에서 제공한 나눔글꼴이 적용되어 있습니다.)
-  - 우아한형제들 **연성체** (`YeonSung`, SIL OFL 1.1)
+  - 우아한형제들 **연성체** (`YeonSung`, SIL OFL 1.1) / **독도체** (`Dokdo`, SIL OFL 1.1)
   - 폰트 및 폰트 아틀라스는 단독으로 판매할 수 없습니다.
 - 번역: Claude, Gemini 기계 번역 + 용어집 기반 검수
 
