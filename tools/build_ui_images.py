@@ -109,7 +109,7 @@ def render_texture(orig_img: Image.Image, ko: str, style: str, rel_path: str, fo
     if not lines:
         return orig_img
 
-    f_dokdo = fonts["dokdo"]
+    f_brush = fonts["brush"]
     f_yeonsung = fonts["yeonsung"]
     f_myeongjo = fonts["myeongjo"]
     f_nanum = fonts["nanum"]
@@ -134,22 +134,22 @@ def render_texture(orig_img: Image.Image, ko: str, style: str, rel_path: str, fo
     if style == "name_l":
         if len(lines) >= 2:
             top = render_grad_line(
-                w, h, lines[0], f_dokdo, int(h * 0.42), (255, 255, 255), (245, 245, 245),
+                w, h, lines[0], f_brush, int(h * 0.44), (255, 255, 255), (245, 245, 245),
                 stroke_w=max(4, h // 32), stroke_col=(0, 0, 0, 255),
                 align="left", left_x=int(w * 0.04), center=(w // 2, int(h * 0.28)),
-                max_w=int(w * 0.75), max_h=int(h * 0.42)
+                max_w=int(w * 0.78), max_h=int(h * 0.44)
             )
             bot = render_grad_line(
-                w, h, " ".join(lines[1:]), f_dokdo, int(h * 0.62), (255, 255, 255), (245, 245, 245),
-                stroke_w=max(5, h // 25), stroke_col=(0, 0, 0, 255),
+                w, h, " ".join(lines[1:]), f_brush, int(h * 0.64), (255, 255, 255), (245, 245, 245),
+                stroke_w=max(5, h // 26), stroke_col=(0, 0, 0, 255),
                 align="right", left_x=int(w * 0.03), center=(w // 2, int(h * 0.70)),
-                max_w=int(w * 0.90), max_h=int(h * 0.56)
+                max_w=int(w * 0.92), max_h=int(h * 0.58)
             )
             return Image.alpha_composite(top, bot)
         return render_grad_line(
-            w, h, lines[0], f_dokdo, int(h * 0.72), (255, 255, 255), (245, 245, 245),
+            w, h, lines[0], f_brush, int(h * 0.74), (255, 255, 255), (245, 245, 245),
             stroke_w=max(5, h // 26), stroke_col=(0, 0, 0, 255),
-            max_w=int(w * 0.92), max_h=int(h * 0.80)
+            max_w=int(w * 0.92), max_h=int(h * 0.82)
         )
 
     if style == "name_b":
@@ -164,11 +164,11 @@ def render_texture(orig_img: Image.Image, ko: str, style: str, rel_path: str, fo
         )
 
     if style in ("name_m", "name_s"):
-        ttf = f_yeonsung if style == "name_m" else f_dokdo
+        ttf = f_yeonsung if style == "name_m" else f_brush
         return render_multiline(
             w, h, lines, ttf,
             lambda ln, cy, bh, i, n: render_grad_line(
-                w, h, ln, ttf, int(bh * 0.78), (255, 255, 255), (245, 240, 230),
+                w, h, ln, ttf, int(bh * 0.80), (255, 255, 255), (245, 240, 230),
                 stroke_w=max(2, bh // 16), stroke_col=(32, 16, 6, 255),
                 glow_w=max(3, bh // 12), glow_col=(45, 22, 10, 150), glow_rad=2.0,
                 center=(w // 2, cy), max_w=int(w * 0.92), max_h=int(bh * 0.86)
@@ -178,23 +178,23 @@ def render_texture(orig_img: Image.Image, ko: str, style: str, rel_path: str, fo
     # 2. Chapter Titles
     if style in ("adv_title_black_glow", "brush_black_glow"):
         return render_multiline(
-            w, h, lines, f_dokdo,
+            w, h, lines, f_brush,
             lambda ln, cy, bh, i, n: render_grad_line(
-                w, h, ln, f_dokdo, int(bh * 0.72), (6, 6, 6), (6, 6, 6),
-                stroke_w=max(2, bh // 100), stroke_col=(6, 6, 6, 255),
+                w, h, ln, f_brush, int(bh * 0.78), (6, 6, 6), (6, 6, 6),
+                stroke_w=max(2, bh // 90), stroke_col=(6, 6, 6, 255),
                 glow_w=max(8, bh // 22), glow_col=(255, 255, 255, 245), glow_rad=max(5.0, bh / 35.0),
-                center=(w // 2, cy), max_w=int(w * 0.88), max_h=int(bh * 0.76)
+                center=(w // 2, cy), max_w=int(w * 0.90), max_h=int(bh * 0.80)
             )
         )
 
     if style == "adv_title_white_shadow":
         return render_multiline(
-            w, h, lines, f_dokdo,
+            w, h, lines, f_brush,
             lambda ln, cy, bh, i, n: render_grad_line(
-                w, h, ln, f_dokdo, int(bh * 0.70), (255, 255, 255), (235, 240, 250),
+                w, h, ln, f_brush, int(bh * 0.74), (255, 255, 255), (235, 240, 250),
                 stroke_w=max(3, bh // 45), stroke_col=(10, 10, 15, 255),
                 glow_w=max(6, bh // 28), glow_col=(0, 0, 0, 210), glow_rad=max(4.0, bh / 40.0),
-                center=(w // 2, cy), max_w=int(w * 0.88), max_h=int(bh * 0.76)
+                center=(w // 2, cy), max_w=int(w * 0.90), max_h=int(bh * 0.80)
             )
         )
 
@@ -233,62 +233,65 @@ def render_texture(orig_img: Image.Image, ko: str, style: str, rel_path: str, fo
     if style == "brush_white_tilted":
         if len(lines) >= 2:
             top = render_grad_line(
-                w, h, lines[0], f_dokdo, int(h * 0.48), (255, 255, 255), (245, 245, 245),
-                stroke_w=max(2, h // 96), stroke_col=(255, 255, 255, 255),
-                center=(int(w * 0.44), int(h * 0.30)), max_w=int(w * 0.78), max_h=int(h * 0.45)
+                w, h, lines[0], f_brush, int(h * 0.56), (255, 255, 255), (245, 245, 245),
+                stroke_w=max(1, h // 140), stroke_col=(255, 255, 255, 255),
+                center=(int(w * 0.44), int(h * 0.29)), max_w=int(w * 0.84), max_h=int(h * 0.52)
             )
             bot = render_grad_line(
-                w, h, " ".join(lines[1:]), f_dokdo, int(h * 0.46), (255, 255, 255), (245, 245, 245),
-                stroke_w=max(2, h // 96), stroke_col=(255, 255, 255, 255),
-                center=(int(w * 0.58), int(h * 0.70)), max_w=int(w * 0.78), max_h=int(h * 0.45)
+                w, h, " ".join(lines[1:]), f_brush, int(h * 0.52), (255, 255, 255), (245, 245, 245),
+                stroke_w=max(1, h // 140), stroke_col=(255, 255, 255, 255),
+                center=(int(w * 0.58), int(h * 0.71)), max_w=int(w * 0.84), max_h=int(h * 0.50)
             )
-            return Image.alpha_composite(top, bot).rotate(8, resample=Image.BICUBIC, expand=False)
+            return Image.alpha_composite(top, bot).rotate(10, resample=Image.BICUBIC, expand=False)
         return render_grad_line(
-            w, h, lines[0], f_dokdo, int(h * 0.72), (255, 255, 255), (245, 245, 245),
-            stroke_w=max(2, h // 96), stroke_col=(255, 255, 255, 255),
-            max_w=int(w * 0.86), max_h=int(h * 0.78)
-        ).rotate(7, resample=Image.BICUBIC, expand=False)
+            w, h, lines[0], f_brush, int(h * 0.78), (255, 255, 255), (245, 245, 245),
+            stroke_w=max(1, h // 140), stroke_col=(255, 255, 255, 255),
+            max_w=int(w * 0.90), max_h=int(h * 0.82)
+        ).rotate(8, resample=Image.BICUBIC, expand=False)
 
     if style == "brush_green":
+        # Clean calligraphy gradient (white -> vibrant green) with subtle shadow, no heavy cartoon border
         im = render_multiline(
-            w, h, lines, f_dokdo,
+            w, h, lines, f_brush,
             lambda ln, cy, bh, i, n: render_grad_line(
-                w, h, ln, f_dokdo, int(bh * 0.76), (255, 255, 255) if i == 0 else (175, 255, 70),
-                (120, 255, 45) if i == 0 else (20, 200, 10),
-                stroke_w=max(5, bh // 22), stroke_col=(10, 20, 5, 255),
-                center=(w // 2, cy), max_w=int(w * 0.86), max_h=int(bh * 0.84)
+                w, h, ln, f_brush, int(bh * 0.86),
+                (255, 255, 255) if i == 0 else (150, 255, 90),
+                (90, 245, 45) if i == 0 else (10, 200, 15),
+                stroke_w=0,
+                glow_w=max(4, bh // 40), glow_col=(5, 25, 5, 160), glow_rad=4.0,
+                center=(w // 2, cy), max_w=int(w * 0.88), max_h=int(bh * 0.88)
             )
         )
-        return im.rotate(5, resample=Image.BICUBIC, expand=False) if len(lines) >= 2 else im
+        return im.rotate(6, resample=Image.BICUBIC, expand=False) if len(lines) >= 2 else im
 
     if style in ("brush_orange_red", "msel_brush_red"):
         return render_multiline(
-            w, h, lines, f_dokdo,
+            w, h, lines, f_brush,
             lambda ln, cy, bh, i, n: render_grad_line(
-                w, h, ln, f_dokdo, int(bh * 0.74), (255, 175, 25), (215, 28, 0),
-                stroke_w=max(3, bh // 50), stroke_col=(255, 245, 230, 255),
-                outer_stroke_w=max(6, bh // 26), outer_stroke_col=(20, 5, 0, 255),
-                center=(w // 2, cy), max_w=int(w * 0.90), max_h=int(bh * 0.82)
+                w, h, ln, f_brush, int(bh * 0.78), (255, 175, 25), (215, 28, 0),
+                stroke_w=max(3, bh // 55), stroke_col=(255, 245, 230, 255),
+                outer_stroke_w=max(6, bh // 28), outer_stroke_col=(20, 5, 0, 255),
+                center=(w // 2, cy), max_w=int(w * 0.90), max_h=int(bh * 0.84)
             )
         )
 
     if style in ("brush_yellow", "msel_brush_gold"):
         return render_multiline(
-            w, h, lines, f_dokdo,
+            w, h, lines, f_brush,
             lambda ln, cy, bh, i, n: render_grad_line(
-                w, h, ln, f_dokdo, int(bh * 0.74), (255, 250, 180), (245, 185, 15),
-                stroke_w=max(4, bh // 28), stroke_col=(25, 15, 0, 255),
-                center=(w // 2, cy), max_w=int(w * 0.90), max_h=int(bh * 0.82)
+                w, h, ln, f_brush, int(bh * 0.78), (255, 250, 180), (245, 185, 15),
+                stroke_w=max(4, bh // 30), stroke_col=(25, 15, 0, 255),
+                center=(w // 2, cy), max_w=int(w * 0.90), max_h=int(bh * 0.84)
             )
         )
 
     if style == "brush_blue":
         return render_multiline(
-            w, h, lines, f_dokdo,
+            w, h, lines, f_brush,
             lambda ln, cy, bh, i, n: render_grad_line(
-                w, h, ln, f_dokdo, int(bh * 0.74), (245, 248, 255), (85, 115, 255),
-                stroke_w=max(4, bh // 28), stroke_col=(15, 18, 65, 255),
-                center=(w // 2, cy), max_w=int(w * 0.90), max_h=int(bh * 0.82)
+                w, h, ln, f_brush, int(bh * 0.78), (245, 248, 255), (85, 115, 255),
+                stroke_w=max(4, bh // 30), stroke_col=(15, 18, 65, 255),
+                center=(w // 2, cy), max_w=int(w * 0.90), max_h=int(bh * 0.84)
             )
         )
 
@@ -316,11 +319,11 @@ def render_texture(orig_img: Image.Image, ko: str, style: str, rel_path: str, fo
 
     # Default: brush_white / msel_brush_white / framed_banner
     return render_multiline(
-        w, h, lines, f_dokdo,
+        w, h, lines, f_brush,
         lambda ln, cy, bh, i, n: render_grad_line(
-            w, h, ln, f_dokdo, int(bh * 0.72), (255, 255, 255), (242, 244, 248),
-            stroke_w=max(3, bh // 30), stroke_col=(12, 12, 18, 255),
-            center=(w // 2, cy), max_w=int(w * 0.90), max_h=int(bh * 0.82)
+            w, h, ln, f_brush, int(bh * 0.78), (255, 255, 255), (242, 244, 248),
+            stroke_w=max(3, bh // 32), stroke_col=(12, 12, 18, 255),
+            center=(w // 2, cy), max_w=int(w * 0.90), max_h=int(bh * 0.84)
         )
     )
 
@@ -380,7 +383,7 @@ if __name__ == "__main__":
     ap.add_argument("--fonts-dir", required=True)
     args = ap.parse_args()
     fonts = {
-        "dokdo": os.path.join(args.fonts_dir, "Dokdo.ttf"),
+        "brush": os.path.join(args.fonts_dir, "SolmoeKimDaegeon-Medium.ttf"),
         "yeonsung": os.path.join(args.fonts_dir, "YeonSung.ttf"),
         "myeongjo": os.path.join(args.fonts_dir, "NanumMyeongjoEB.ttf"),
         "nanum": os.path.join(args.fonts_dir, "NanumGothic-Bold.ttf"),

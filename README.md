@@ -5,8 +5,8 @@ Steam판 **NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst HD**용 비공식
 
 - 대상: 64비트 HD 버전 `dlc\NSUNS3.exe` (2013년판 32비트 `NS3FB.exe`용이 아님)
 - 텍스트: 고유 문자열 25,065개 번역 (Claude, Gemini 기계 번역 바탕) · 게임 태그(`color`, `icon`, `string` 등) 100% 보존
-- **UI 이미지 한글화 (v2.0.0)**: 타이틀·모드 선택·캐릭터 선택·배틀 연출·캐릭터 이름 584개·챕터 타이틀 26개·스토리 텔롭 110개·미션 선택 41개 등 **총 784개 `.xfbin` (967개 DXT5 텍스처)** 한글화
-- 폰트 (전부 SIL OFL 1.1): **나눔고딕 Bold** (공용 UI 아틀라스), **독도체** (붓글씨 로고·캐릭터 이름·챕터 타이틀), **연성체** (타이틀·배너·보스/중형 이름), **나눔명조 ExtraBold** (스토리 텔롭)
+- **UI 이미지 한글화 (v2.1.0)**: 타이틀·모드 선택·캐릭터 선택·배틀 연출·캐릭터 이름 584개·챕터 타이틀 26개·스토리 텔롭 110개·미션 선택 41개 등 **총 784개 `.xfbin` (967개 DXT5 텍스처)** 한글화
+- 폰트 (전부 상업적 무료·재배포 허용): **솔뫼 김대건체 Medium** (당진시, 붓글씨 로고·캐릭터 이름·챕터 타이틀), **나눔고딕 Bold** (SIL OFL 1.1, 공용 UI 아틀라스), **연성체** (SIL OFL 1.1, 타이틀·배너·보스/중형 이름), **나눔명조 ExtraBold** (SIL OFL 1.1, 스토리 텔롭)
 - `.exe`와 `.cpk`는 수정하지 않음 → `dlc\data_win32\` 루즈 파일 방식, `uninstall.bat`으로 바로 원상 복구
 
 > 번역은 기계 번역(Claude, Gemini)을 바탕으로 했습니다. 어색한 문장이나 오역을 발견하면 [이슈](../../issues)로 알려 주세요.
@@ -103,11 +103,11 @@ install.bat / uninstall.bat  Windows 원클릭 설치·제거
 ## 크레딧 · 라이선스
 
 - 도구 스크립트와 한국어 번역 데이터: MIT 라이선스 ([LICENSE](LICENSE))
-- 폰트 (전부 **SIL Open Font License 1.1**, [LICENSE-FONT-OFL.txt](LICENSE-FONT-OFL.txt)):
-  - 네이버 **나눔고딕 Bold** / **나눔명조 ExtraBold** (이 패치에는 네이버에서 제공한 나눔글꼴이 적용되어 있습니다.)
-  - 우아한형제들 **연성체** (`YeonSung`)
-  - **독도체** (`Dokdo`)
-  - 폰트 및 폰트 아틀라스는 단독으로 판매할 수 없으며, 수정본도 동일한 OFL 1.1로만 배포할 수 있습니다.
+- 폰트:
+  - **솔뫼 김대건체 Medium** (당진시 · 한국콘텐츠진흥원 · 충남정보문화산업진흥원 배포 — 영리·비영리 자유 사용 및 변형 허용, 폰트 파일 유상 판매 금지)
+  - 네이버 **나눔고딕 Bold** / **나눔명조 ExtraBold** (SIL OFL 1.1, [LICENSE-FONT-OFL.txt](LICENSE-FONT-OFL.txt) — 이 패치에는 네이버에서 제공한 나눔글꼴이 적용되어 있습니다.)
+  - 우아한형제들 **연성체** (`YeonSung`, SIL OFL 1.1)
+  - 폰트 및 폰트 아틀라스는 단독으로 판매할 수 없습니다.
 - 번역: Claude, Gemini 기계 번역 + 용어집 기반 검수
 
 NARUTO SHIPPUDEN: Ultimate Ninja STORM 3 Full Burst는 BANDAI NAMCO Entertainment / CyberConnect2의 저작물이며, 원작 ©岸本斉史 スコット/集英社・テレビ東京・ぴえろ 입니다. 이 패치는 비공식 비영리 팬 패치이며 BANDAI NAMCO Entertainment와 관련이 없습니다.
