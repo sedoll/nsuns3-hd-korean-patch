@@ -57,6 +57,7 @@
 - Hiruzen Sarutobi → 사루토비 히루젠
 - Hashirama Senju / Tobirama Senju → 센쥬 하시라마 / 센쥬 토비라마
 - Kisame / Deidara / Sasori / Hidan / Kakuzu / Zetsu → 키사메 / 데이다라 / 사소리 / 히단 / 카쿠즈 / 제츠
+- White Zetsu / Black Zetsu / Spiral Zetsu → 하얀 제츠 / 검은 제츠 / 소용돌이 제츠
 - Suigetsu / Jugo / Karin → 스이게츠 / 쥬고 / 카린
 - Darui / Cee / Kankuro / Temari / Chiyo / Mifune / Hanzo → 다루이 / 시 / 칸쿠로 / 테마리 / 치요 / 미후네 / 한조
 
